@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Complete - Ready to Proceed</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Verification Complete ✓</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Good news! Your identity verification has been completed successfully, and your account is now fully active.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">✓ Account Status</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Account Number:</strong></td>
+                        <td>{{account_number}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Account Type:</strong></td>
+                        <td>{{account_type}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Status:</strong></td>
+                        <td><span style="color: #059669; font-weight: 600;">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Verified:</strong></td>
+                        <td>{{verification_date}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Next Steps</h3>
+            <p>You can now proceed with your investment in <strong>{{opportunity_name}}</strong>. In a separate email, you'll receive:</p>
+
+            <ol>
+                <li><strong>Investment Documentation Pack</strong> – including subscription agreement and SPV documents</li>
+                <li><strong>Funding Instructions</strong> – with bank details and payment reference</li>
+            </ol>
+
+            <p>These emails will arrive shortly (within the next hour).</p>
+
+            <div class="button-container">
+                <a href="{{client_portal_url}}" class="button" style="color: white;">Access Client Portal</a>
+            </div>
+
+            <p>You can now log in to your client portal using the credentials sent in a separate email. Your portal provides access to:</p>
+            <ul>
+                <li>Investment documents</li>
+                <li>Portfolio overview</li>
+                <li>Transaction history</li>
+                <li>Statements and tax documents</li>
+            </ul>
+
+            <p>Thank you for choosing Kumbra Capital. If you have any questions, we're here to help.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Support</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

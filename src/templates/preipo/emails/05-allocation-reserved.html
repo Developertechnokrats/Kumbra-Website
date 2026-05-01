@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allocation Reserved - {{opportunity_name}}</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Your Allocation Has Been Reserved</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Thank you for your interest in the {{opportunity_name}} opportunity. We're pleased to confirm that an indicative allocation has been reserved for you, subject to completion of our onboarding process.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Reserved Allocation</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Opportunity:</strong></td>
+                        <td>{{opportunity_name}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reserved Amount:</strong></td>
+                        <td>{{currency}}{{allocation_amount}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Structure:</strong></td>
+                        <td>{{structure_type}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reservation Valid Until:</strong></td>
+                        <td>{{reservation_expiry_date}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Next Steps</h3>
+            <p>To proceed with this investment, we need to complete the following steps:</p>
+
+            <ol>
+                <li><strong>Account Opening:</strong> Complete our brief account application (if not already done)</li>
+                <li><strong>KYC Verification:</strong> Provide identification and proof of address documents</li>
+                <li><strong>Investment Documentation:</strong> Review and sign the subscription agreement and SPV documents</li>
+                <li><strong>Funding:</strong> Transfer funds by the settlement deadline</li>
+            </ol>
+
+            <p>We'll send separate emails with instructions for each step. Most clients complete the process within 5-7 business days.</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ Reservation Note</p>
+                <p style="margin-bottom: 0;">Your allocation is reserved but not confirmed until all steps are completed and funds are received. Allocations may be reallocated if the process is not completed by {{reservation_expiry_date}}. This reservation does not constitute a binding agreement.</p>
+            </div>
+
+            <div class="button-container">
+                <a href="{{client_portal_url}}" class="button" style="color: white;">Access Your Client Portal</a>
+            </div>
+
+            <p>If you have any questions or need assistance, please don't hesitate to reach out. We're here to help guide you through the process.</p>
+
+            <p>Best regards,<br>
+            <strong>{{sender_name}}</strong><br>
+            Kumbra Capital</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Contact Us</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT DISCLAIMER</strong></p>
+                <p>This reservation is indicative only and subject to completion of suitability assessment, KYC verification, execution of subscription documentation, and receipt of funds. Allocations may be reduced or withdrawn at Kumbra Capital's discretion.</p>
+                <p>Private company investments are illiquid, high-risk, and suitable only for sophisticated investors. Capital is at risk. You may lose all of your invested capital.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

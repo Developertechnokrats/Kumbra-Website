@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Documentation - Action Required</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Investment Documentation Ready for Signature</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Your investment documentation for <strong>{{opportunity_name}}</strong> is now ready for your review and signature.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Investment Summary</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Opportunity:</strong></td>
+                        <td>{{opportunity_name}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Investment Amount:</strong></td>
+                        <td>{{currency}}{{allocation_amount}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Structure:</strong></td>
+                        <td>{{structure_type}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SPV/Entity Name:</strong></td>
+                        <td>{{spv_name}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Documents Included</h3>
+            <p>Please review the following documents carefully:</p>
+
+            <ol>
+                <li><strong>Subscription Agreement</strong> – Your commitment to subscribe for units/interests in the SPV</li>
+                <li><strong>SPV Limited Partnership Agreement / Operating Agreement</strong> – Governing document for the SPV</li>
+                <li><strong>Information Memorandum</strong> – Details about the underlying investment and structure</li>
+                <li><strong>Risk Disclosure Statement</strong> – Comprehensive risk warnings</li>
+                <li><strong>Fee Schedule</strong> – Transparent breakdown of all fees and costs</li>
+            </ol>
+
+            <div class="button-container">
+                <a href="{{document_signing_url}}" class="button" style="color: white;">Review & Sign Documents</a>
+            </div>
+
+            <p class="text-small text-muted" style="text-align: center;">Secure electronic signature via DocuSign / Adobe Sign</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ Important - Read Carefully</p>
+                <p>These are legally binding documents. Please:</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>Read all documents thoroughly before signing</li>
+                    <li>Pay particular attention to the Risk Disclosure Statement</li>
+                    <li>Seek independent legal or financial advice if needed</li>
+                    <li>Contact us with any questions before signing</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Key Points to Note</h3>
+
+            <p><strong>Fees:</strong> {{fees_summary}}</p>
+
+            <p><strong>Settlement Date:</strong> {{settlement_date}}</p>
+
+            <p><strong>Signature Deadline:</strong> Please complete signing by <strong>{{signature_deadline}}</strong></p>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">⚠️ Risk Reminder</p>
+                <p style="margin-bottom: 0;">This is a high-risk, illiquid investment. You could lose your entire investment. There is no guaranteed exit via IPO or otherwise. Only proceed if you fully understand and accept these risks and can afford to lose the entire investment amount.</p>
+            </div>
+
+            <p><strong>Questions?</strong> If anything is unclear or you have questions about the documents, please call us at {{support_phone}} or email {{support_email}} before signing.</p>
+
+            <p>Once documents are signed, we'll send your funding instructions.</p>
+
+            <p>Best regards,<br>
+            <strong>{{sender_name}}</strong><br>
+            Kumbra Capital</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Need Help?</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT LEGAL NOTICE</strong></p>
+                <p>The documents provided constitute legally binding agreements. By signing, you confirm that you have read, understood, and agree to the terms. Kumbra Capital recommends seeking independent legal advice before signing.</p>
+                <p>This investment is high-risk and illiquid. Capital is at risk. No guarantee is made regarding returns, exits, or IPO timing.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

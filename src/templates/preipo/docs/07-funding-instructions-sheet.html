@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funding Instructions</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body>
+    <div class="document-container">
+        <div class="document-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="logo">
+            <h1 class="document-title">Funding Instructions</h1>
+            <p class="document-subtitle">{{opportunity_name}}</p>
+        </div>
+
+        <div class="section">
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 30%;"><strong>Investor Name:</strong></td>
+                    <td>{{client_first_name}} {{client_last_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Account Number:</strong></td>
+                    <td>{{client_account_number}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Investment Amount:</strong></td>
+                    <td style="font-size: 20px; font-weight: 700; color: #1e3a5f;">{{currency}}{{allocation_amount}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Payment Deadline:</strong></td>
+                    <td style="color: #d97706; font-weight: 600; font-size: 16px;">{{payment_deadline_datetime}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Payment Reference:</strong></td>
+                    <td style="font-family: monospace; font-weight: 700; font-size: 16px; color: #dc2626;">{{payment_reference}}</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="warning-box">
+            <p class="info-box-title">⚠️ CRITICAL - PAYMENT REFERENCE REQUIRED</p>
+            <p style="font-size: 16px; margin-bottom: 0;">You <strong>MUST</strong> include the reference <strong style="font-family: monospace; font-size: 18px;">{{payment_reference}}</strong> with your payment. Failure to include this reference will delay processing and may result in loss of your allocation.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Bank Transfer Details</h2>
+
+            <div style="background-color: #f8f9fa; border: 3px solid #1e3a5f; padding: 32px; margin: 24px 0;">
+                <table style="width: 100%; font-family: 'Courier New', monospace; font-size: 15px;">
+                    <tr>
+                        <td style="padding: 12px 0; font-weight: 700; width: 200px;">ACCOUNT NAME:</td>
+                        <td style="padding: 12px 0;">{{bank_account_name}}</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0; font-weight: 700;">BANK NAME:</td>
+                        <td style="padding: 12px 0;">{{bank_name}}</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0; font-weight: 700;">BANK ADDRESS:</td>
+                        <td style="padding: 12px 0;">{{bank_address}}</td>
+                    </tr>
+                    <tr style="border-top: 1px solid #ccc;">
+                        <td style="padding: 12px 0; font-weight: 700;">SORT CODE:</td>
+                        <td style="padding: 12px 0; font-size: 18px;">{{sort_code}}</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0; font-weight: 700;">ACCOUNT NUMBER:</td>
+                        <td style="padding: 12px 0; font-size: 18px;">{{account_number_bank}}</td>
+                    </tr>
+                    <tr style="border-top: 1px solid #ccc;">
+                        <td style="padding: 12px 0; font-weight: 700;">IBAN:</td>
+                        <td style="padding: 12px 0; font-size: 14px;">{{iban}}</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0; font-weight: 700;">BIC/SWIFT CODE:</td>
+                        <td style="padding: 12px 0;">{{swift_bic}}</td>
+                    </tr>
+                    <tr style="border-top: 3px solid #dc2626;">
+                        <td style="padding: 16px 0; font-weight: 700; color: #dc2626; font-size: 16px;">PAYMENT REFERENCE:</td>
+                        <td style="padding: 16px 0; font-weight: 700; color: #dc2626; font-size: 18px;">{{payment_reference}}</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="section section-border">
+            <h2>Payment Instructions</h2>
+
+            <h3>1. Transfer Amount</h3>
+            <p>You must transfer exactly <strong>{{currency}}{{allocation_amount}}</strong> in {{currency}}.</p>
+            <ul>
+                <li>Do not send more or less than the specified amount</li>
+                <li>Do not send in any currency other than {{currency}}</li>
+                <li>Ensure your bank does not deduct fees from the amount (send as OUR, not SHA)</li>
+            </ul>
+
+            <h3>2. Transfer from Your Own Account</h3>
+            <p><strong>Critically important:</strong> Funds must originate from a bank account in your own name.</p>
+            <ul>
+                <li>We cannot accept third-party payments</li>
+                <li>We cannot accept payments from business accounts (unless you are investing as a company)</li>
+                <li>Joint account transfers are acceptable if you are a named account holder</li>
+            </ul>
+
+            <h3>3. Include Payment Reference</h3>
+            <p>Your unique payment reference is: <strong style="font-family: monospace; font-size: 18px;">{{payment_reference}}</strong></p>
+            <ul>
+                <li>Enter this reference in the "reference" or "payment description" field</li>
+                <li>Without this reference, we cannot match your payment to your subscription</li>
+                <li>Copy it carefully to avoid errors</li>
+            </ul>
+
+            <h3>4. Transfer Method</h3>
+            <p>We recommend:</p>
+            <ul>
+                <li><strong>CHAPS</strong> (same-day, guaranteed arrival) - Recommended</li>
+                <li><strong>Faster Payment</strong> (typically same-day, up to £1m)</li>
+                <li><strong>BACS</strong> (3 business days) - Only if deadline permits</li>
+                <li><strong>International SWIFT</strong> (2-5 business days) - For non-UK banks</li>
+            </ul>
+
+            <p><strong>Do NOT send:</strong></p>
+            <ul>
+                <li>Cash</li>
+                <li>Cheques</li>
+                <li>Cryptocurrency</li>
+            </ul>
+
+            <h3>5. Verify Details Before Sending</h3>
+            <p>Always verify bank details independently before sending funds:</p>
+            <ul>
+                <li>Call us on {{support_phone}} to confirm bank details verbally</li>
+                <li>Do not rely solely on email instructions</li>
+                <li>Be alert to fraud attempts (we will never ask you to change bank details at short notice)</li>
+            </ul>
+        </div>
+
+        <div class="section section-border">
+            <h2>After You Transfer</h2>
+
+            <h3>Confirmation Email</h3>
+            <p>Once you've made the transfer, please email {{support_email}} with:</p>
+            <ul>
+                <li>Confirmation that payment has been sent</li>
+                <li>Date and time of transfer</li>
+                <li>Transfer method (CHAPS, Faster Payment, etc.)</li>
+                <li>Payment reference used</li>
+                <li>Optionally, a screenshot of the transfer confirmation (with sensitive details redacted)</li>
+            </ul>
+
+            <h3>Receipt Confirmation</h3>
+            <p>We will confirm receipt of your funds within 1 business day of receiving cleared funds. If you don't receive confirmation within 2 business days, contact us immediately.</p>
+
+            <h3>Next Steps After Funding</h3>
+            <ol>
+                <li>We confirm receipt of funds (1 business day)</li>
+                <li>Your subscription is processed and shares are purchased</li>
+                <li>You receive a Trade Confirmation / Contract Note (2-3 business days)</li>
+                <li>You receive a Completion Pack with final documentation (within 14 days)</li>
+            </ol>
+        </div>
+
+        <div class="warning-box">
+            <p class="info-box-title">⏰ Payment Deadline: {{payment_deadline_datetime}}</p>
+            <p>Funds must be received (not just sent) by this deadline. Consider bank processing times:</p>
+            <ul style="margin: 8px 0 0 0;">
+                <li><strong>CHAPS:</strong> Same day if sent before 3pm</li>
+                <li><strong>Faster Payment:</strong> Usually same day</li>
+                <li><strong>BACS:</strong> 3 business days</li>
+                <li><strong>International SWIFT:</strong> 2-5 business days</li>
+            </ul>
+            <p style="margin: 12px 0 0 0;"><strong>Late payment may result in:</strong></p>
+            <ul style="margin: 8px 0 0 0;">
+                <li>Cancellation of your subscription</li>
+                <li>Reallocation of your reserved shares</li>
+                <li>Loss of opportunity to participate</li>
+            </ul>
+            <p style="margin-top: 12px; margin-bottom: 0;"><strong>If you cannot meet the deadline:</strong> Contact us immediately at {{support_email}} or {{support_phone}}. Extensions are at our sole discretion and not guaranteed.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Anti-Fraud Notice</h2>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">🚨 Protect Yourself from Fraud</p>
+                <p><strong>Always verify bank details before sending funds:</strong></p>
+                <ul style="margin: 8px 0;">
+                    <li>Call Kumbra Capital directly on {{support_phone}} to confirm details</li>
+                    <li>Do not rely solely on email instructions</li>
+                    <li>Be suspicious of last-minute changes to bank details</li>
+                    <li>We will NEVER ask you to send funds to a personal account</li>
+                    <li>We will NEVER ask you to send funds via Western Union, MoneyGram, or cryptocurrency</li>
+                </ul>
+                <p><strong>If you receive suspicious instructions:</strong></p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>Do NOT send funds</li>
+                    <li>Call us immediately on {{support_phone}}</li>
+                    <li>Verify instructions independently via a trusted phone number</li>
+                </ul>
+            </div>
+
+            <p><strong>Liability:</strong> Kumbra Capital accepts no liability for funds sent to incorrect accounts as a result of failure to verify bank details or falling victim to fraud.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Contact Information</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 30%;"><strong>Operations Team Email:</strong></td>
+                    <td>{{support_email}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Phone:</strong></td>
+                    <td>{{support_phone}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Support Hours:</strong></td>
+                    <td>Monday-Friday, 9:00am - 6:00pm GMT</td>
+                </tr>
+            </table>
+
+            <p>If you have any questions or need assistance, please contact us before the deadline.</p>
+        </div>
+
+        <div class="document-footer">
+            <p><strong>Kumbra Capital Limited</strong> | Company Number: {{company_number}} | Registered in England and Wales</p>
+            <p>Registered Office: {{registered_office_address}}</p>
+            <p class="text-muted">This document is confidential and intended solely for {{client_first_name}} {{client_last_name}}.</p>
+        </div>
+    </div>
+</body>
+</html>

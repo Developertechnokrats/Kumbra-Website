@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents Received - Under Review</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Documents Received</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Thank you for submitting your identity verification documents. We can confirm receipt of the following:</p>
+
+            <div class="info-box">
+                <p class="info-box-title">✓ Documents Received</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>{{document_list}}</li>
+                </ul>
+                <p style="margin: 12px 0 0 0;"><strong>Received:</strong> {{received_datetime}}</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">What Happens Next</h3>
+            <p>Our compliance team will review your documents, typically within 1-2 business days. We may contact you if we require any clarification or additional information.</p>
+
+            <p>Once your verification is approved, we'll send you:</p>
+            <ol>
+                <li>Investment documentation pack for review and signature</li>
+                <li>Funding instructions with payment deadline</li>
+            </ol>
+
+            <p>You don't need to take any action at this stage. We'll be in touch shortly.</p>
+
+            <p>Best regards,<br>
+            <strong>Compliance Team</strong><br>
+            Kumbra Capital</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Questions?</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p class="text-small">This is an automated confirmation. If you believe you've received this in error, please contact us immediately.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

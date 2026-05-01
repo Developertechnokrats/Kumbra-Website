@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exit Event - Distribution Notice</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Exit Event: Distribution Notice</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>We're pleased to inform you that your investment in <strong>{{opportunity_name}}</strong> has reached a liquidity event.</p>
+
+            <p><strong>Event Type:</strong> {{exit_type}}</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Distribution Summary</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Your Original Investment:</strong></td>
+                        <td>{{currency}}{{original_investment}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gross Proceeds:</strong></td>
+                        <td>{{currency}}{{gross_proceeds}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Less: Fees & Costs</strong></td>
+                        <td>{{currency}}{{fees_costs}}</td>
+                    </tr>
+                    <tr style="border-top: 2px solid #1e3a5f;">
+                        <td><strong>Net Distribution to You:</strong></td>
+                        <td style="font-size: 20px; font-weight: 700; color: #059669;">{{currency}}{{net_distribution}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Return on Investment:</strong></td>
+                        <td style="font-weight: 600;">{{roi_percentage}}%</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Exit Details</h3>
+            <p>{{exit_description_text}}</p>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Exit Date:</strong></td>
+                    <td>{{exit_date}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Acquirer / Listing:</strong></td>
+                    <td>{{acquirer_or_exchange}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Exit Price per Share:</strong></td>
+                    <td>{{currency}}{{exit_price_per_share}}</td>
+                </tr>
+            </table>
+
+            <h3 style="color: #2c5f8d;">Distribution Schedule</h3>
+            <p><strong>Expected Distribution Date:</strong> {{distribution_date}}</p>
+            <p><strong>Payment Method:</strong> {{payment_method}}</p>
+            <p><strong>Bank Account (on file):</strong> {{bank_account_masked}}</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ Tax Considerations</p>
+                <p>This distribution will likely trigger a capital gains tax liability. We recommend consulting your tax adviser promptly to understand:</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>Your capital gains tax liability</li>
+                    <li>Whether payment on account is required</li>
+                    <li>Any allowable deductions or reliefs</li>
+                    <li>Self-assessment reporting requirements</li>
+                </ul>
+                <p style="margin-top: 12px; margin-bottom: 0;"><strong>Tax documents:</strong> We'll provide a detailed tax statement and certificate by {{tax_docs_date}}.</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Fee Breakdown</h3>
+            <p>The following fees were deducted from the gross proceeds:</p>
+            <table class="data-table">
+                <tr>
+                    <th>Fee Type</th>
+                    <th style="text-align: right;">Amount</th>
+                </tr>
+                <tr>
+                    <td>SPV Management Fee</td>
+                    <td style="text-align: right;">{{currency}}{{spv_mgmt_fee}}</td>
+                </tr>
+                <tr>
+                    <td>Performance Fee / Carry</td>
+                    <td style="text-align: right;">{{currency}}{{performance_fee}}</td>
+                </tr>
+                <tr>
+                    <td>Transaction Costs</td>
+                    <td style="text-align: right;">{{currency}}{{transaction_costs}}</td>
+                </tr>
+                <tr>
+                    <td>Legal & Admin</td>
+                    <td style="text-align: right;">{{currency}}{{legal_admin}}</td>
+                </tr>
+                <tr style="border-top: 2px solid #1e3a5f;">
+                    <td><strong>Total Fees</strong></td>
+                    <td style="text-align: right; font-weight: 700;">{{currency}}{{total_fees}}</td>
+                </tr>
+            </table>
+
+            <h3 style="color: #2c5f8d;">What Happens Next</h3>
+            <ol>
+                <li><strong>Distribution:</strong> Funds will be transferred to your bank account on {{distribution_date}}</li>
+                <li><strong>Final Statement:</strong> You'll receive a comprehensive exit statement with full details</li>
+                <li><strong>Tax Documents:</strong> Tax reporting documents will be issued by {{tax_docs_date}}</li>
+                <li><strong>SPV Wind-Down:</strong> The SPV will be formally wound down within {{winddown_timeframe}}</li>
+            </ol>
+
+            <div class="info-box">
+                <p class="info-box-title">Thank You</p>
+                <p style="margin-bottom: 0;">Thank you for investing with Kumbra Capital. We're pleased to have facilitated this successful outcome for you. If you have questions or would like to discuss future investment opportunities, please don't hesitate to reach out.</p>
+            </div>
+
+            <p>If you have any questions about this distribution or need any clarification, please contact us.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Distribution Support</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>TAX NOTICE</strong></p>
+                <p>This distribution may trigger tax liabilities. Kumbra Capital does not provide tax advice. You should consult a qualified tax adviser regarding the treatment of this distribution for your personal circumstances.</p>
+                <p>Tax documents will be issued in accordance with HMRC requirements. Please ensure you report this gain in your self-assessment tax return for the {{tax_year}} tax year.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

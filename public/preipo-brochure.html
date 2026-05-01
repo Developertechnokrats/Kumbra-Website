@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-IPO Investment Guide - Kumbra Capital</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background: #ffffff;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* PDF Print Styles */
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .page {
+                page-break-after: always;
+                page-break-inside: avoid;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Kumbra Brand Colors */
+        .bg-primary { background-color: #1e293b; }
+        .bg-secondary { background-color: #64748b; }
+        .bg-light { background-color: #f8fafc; }
+        .bg-accent { background-color: #cbd5e1; }
+
+        .text-primary { color: #1e293b; }
+        .text-secondary { color: #64748b; }
+        .text-light { color: #cbd5e1; }
+        .text-white { color: #ffffff; }
+
+        /* Cover Page */
+        .cover {
+            background: linear-gradient(135deg, #1e293b 0%, #475569 50%, #64748b 100%);
+            padding: 60px 50px;
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo {
+            height: 80px;
+            margin-bottom: 40px;
+        }
+
+        .cover-title {
+            font-size: 52px;
+            font-weight: bold;
+            margin: 40px 0 20px 0;
+            letter-spacing: -1px;
+        }
+
+        .cover-subtitle {
+            font-size: 26px;
+            color: #cbd5e1;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .divider {
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(to right, #64748b, #cbd5e1);
+            margin: 40px auto;
+        }
+
+        .cover-image {
+            width: 100%;
+            max-width: 600px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            margin: 40px auto;
+        }
+
+        .cover-text {
+            font-size: 20px;
+            color: #94a3b8;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 40px auto 0;
+        }
+
+        /* Content Pages */
+        .content-page {
+            padding: 50px 50px 60px 50px;
+        }
+
+        .page-header {
+            border-bottom: 4px solid #1e293b;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        .page-title {
+            font-size: 42px;
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .page-description {
+            font-size: 18px;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        /* Stats Box */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 12px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        /* Company Card - Featured */
+        .featured-card {
+            border: 3px solid #1e293b;
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 30px;
+            background: linear-gradient(to bottom right, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 4px 20px rgba(30, 41, 59, 0.12);
+        }
+
+        .company-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .company-logo {
+            width: 90px;
+            height: 90px;
+            padding: 12px;
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            margin-right: 25px;
+            object-fit: contain;
+        }
+
+        .company-info h3 {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+
+        .company-meta {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+
+        .valuation-badge {
+            display: inline-block;
+            background: #1e293b;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .company-description {
+            font-size: 15px;
+            color: #475569;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .metric-item {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .metric-item:not(:last-child) {
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .metric-value {
+            font-size: 36px;
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+
+        .metric-value.positive {
+            color: #22c55e;
+        }
+
+        .metric-label {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        /* Performance Highlight */
+        .performance-box {
+            background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+            border-left: 5px solid #22c55e;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .performance-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #15803d;
+            margin-bottom: 8px;
+        }
+
+        .performance-text {
+            font-size: 14px;
+            color: #166534;
+            font-weight: 500;
+        }
+
+        .highlight-text {
+            font-size: 15px;
+            color: #475569;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        /* Company Grid - Smaller Cards */
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .company-card {
+            background: linear-gradient(to bottom, #f8fafc 0%, #ffffff 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            transition: all 0.3s;
+        }
+
+        .company-card:hover {
+            border-color: #1e293b;
+            box-shadow: 0 8px 24px rgba(30, 41, 59, 0.15);
+        }
+
+        .small-logo {
+            width: 70px;
+            height: 70px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            object-fit: contain;
+        }
+
+        .company-card h4 {
+            font-size: 20px;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+
+        .company-card .meta {
+            font-size: 12px;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .return-highlight {
+            font-size: 32px;
+            font-weight: bold;
+            color: #22c55e;
+            margin: 10px 0 5px 0;
+        }
+
+        .company-card .valuation {
+            font-size: 13px;
+            color: #475569;
+        }
+
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .benefit-card {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid #1e293b;
+        }
+
+        .benefit-card:nth-child(even) {
+            border-left-color: #64748b;
+        }
+
+        .benefit-icon {
+            width: 55px;
+            height: 55px;
+            background: #1e293b;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        .benefit-card:nth-child(even) .benefit-icon {
+            background: #64748b;
+        }
+
+        .benefit-card h4 {
+            font-size: 20px;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.7;
+        }
+
+        /* Returns Calculator */
+        .returns-box {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            padding: 35px;
+            border-radius: 12px;
+            border-left: 6px solid #1e293b;
+            margin: 40px 0;
+        }
+
+        .returns-box h3 {
+            font-size: 26px;
+            color: #1e293b;
+            margin-bottom: 25px;
+        }
+
+        .returns-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 18px 0;
+            border-bottom: 1px solid #93c5fd;
+        }
+
+        .returns-item:last-child {
+            border-bottom: none;
+        }
+
+        .returns-label {
+            font-size: 14px;
+            color: #1e40af;
+            font-weight: 500;
+        }
+
+        .returns-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e293b;
+        }
+
+        .returns-value.positive {
+            color: #22c55e;
+        }
+
+        /* CTA Section */
+        .cta-box {
+            background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+            padding: 45px;
+            border-radius: 16px;
+            text-align: center;
+            color: white;
+            margin: 40px 0;
+        }
+
+        .cta-box h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .cta-box p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .cta-logo {
+            height: 60px;
+            margin: 30px 0;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            font-size: 16px;
+            color: #cbd5e1;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Disclaimer */
+        .disclaimer {
+            background: #f8fafc;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            margin-top: 30px;
+        }
+
+        .disclaimer p {
+            font-size: 10px;
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        .page-footer {
+            position: absolute;
+            bottom: 20px;
+            left: 50px;
+            right: 50px;
+            text-align: center;
+            font-size: 10px;
+            color: #94a3b8;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .page-number {
+            float: right;
+            color: #1e293b;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: COVER -->
+    <div class="page cover">
+        <div>
+            <img src="https://kumbracapital.com/logolight.png" alt="Kumbra Capital" class="logo">
+
+            <h1 class="cover-title">Pre-IPO Investment Guide</h1>
+            <p class="cover-subtitle">Access Tomorrow's Market Leaders Today</p>
+
+            <div class="divider"></div>
+
+            <img src="https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Investment Growth" class="cover-image">
+
+            <p class="cover-text">
+                Discover exclusive opportunities to invest in high-growth private companies before they enter public markets
+            </p>
+        </div>
+    </div>
+
+    <!-- PAGE 2: RECENT IPO WINNERS -->
+    <div class="page content-page">
+        <div class="page-header">
+            <h2 class="page-title">Recent IPO Winners</h2>
+            <p class="page-description">2024 saw the IPO market come back to life with spectacular returns for early investors</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">38%</div>
+                <div class="stat-label">IPO Increase</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">176</div>
+                <div class="stat-label">Public Offerings</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">$33B</div>
+                <div class="stat-label">Capital Raised</div>
+            </div>
+        </div>
+
+        <div class="featured-card no-break">
+            <div class="company-header">
+                <img src="https://logo.clearbit.com/reddit.com" alt="Reddit" class="company-logo">
+                <div class="company-info">
+                    <h3>Reddit (RDDT)</h3>
+                    <div class="company-meta">Social Media • March 2024</div>
+                </div>
+            </div>
+
+            <div class="company-description">
+                Reddit's IPO debut in March 2024 at $34 per share opened 38% higher at $47 and closed at $50.31 on day one. Early investors who recognized this opportunity before the public market have been handsomely rewarded.
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value">$34.00</div>
+                    <div class="metric-label">IPO Price</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">$50.31</div>
+                    <div class="metric-label">First Day Close</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">+48%</div>
+                    <div class="metric-label">Day One Gain</div>
+                </div>
+            </div>
+
+            <div class="performance-box">
+                <div class="performance-number">+309%</div>
+                <div class="performance-text">Current performance from IPO price</div>
+                <div class="performance-text">Market Cap: $32.98 billion</div>
+                <div class="highlight-text">
+                    <strong>$10,000 became $40,920 • $50,000 became $204,600</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="company-grid">
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/astera-labs.com" alt="Astera Labs" class="small-logo">
+                <h4>Astera Labs</h4>
+                <div class="meta">Semiconductor • March 2024</div>
+                <div class="return-highlight">+200%</div>
+                <div class="valuation">$14B valuation</div>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/vikingcruises.com" alt="Viking Holdings" class="small-logo">
+                <h4>Viking Holdings</h4>
+                <div class="meta">Travel • May 2024</div>
+                <div class="return-highlight">+77%</div>
+                <div class="valuation">$22.21B valuation</div>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/amersports.com" alt="Amer Sports" class="small-logo">
+                <h4>Amer Sports</h4>
+                <div class="meta">Athletic Apparel • Feb 2024</div>
+                <div class="return-highlight">+102%</div>
+                <div class="valuation">$15.25B valuation</div>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/rubrik.com" alt="Rubrik" class="small-logo">
+                <h4>Rubrik</h4>
+                <div class="meta">Cybersecurity • April 2024</div>
+                <div class="return-highlight">+97%</div>
+                <div class="valuation">High growth potential</div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            Kumbra Capital | Confidential
+            <span class="page-number">2</span>
+        </div>
+    </div>
+
+    <!-- PAGE 3: TOP IPOs TO WATCH 2026 - PART 1 -->
+    <div class="page content-page">
+        <div class="page-header">
+            <h2 class="page-title">Top IPOs to Watch in 2026</h2>
+            <p class="page-description">Companies positioned to deliver exceptional returns to early investors</p>
+        </div>
+
+        <div class="featured-card no-break">
+            <div class="company-header">
+                <img src="https://logo.clearbit.com/databricks.com" alt="Databricks" class="company-logo">
+                <div class="company-info">
+                    <h3>Databricks</h3>
+                    <div class="company-meta">Enterprise Software / AI</div>
+                    <span class="valuation-badge">$43B Valuation</span>
+                </div>
+            </div>
+
+            <div class="company-description">
+                The AI data giant transforming enterprise data management. Revenue grew 60% last year with 140% net revenue retention. Strategic acquisitions including MosaicML strengthen AI capabilities. Databricks processes over $1 trillion in payment volume and maintains positive cash flow.
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value positive">60%</div>
+                    <div class="metric-label">Revenue Growth</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">140%</div>
+                    <div class="metric-label">Net Retention</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">2026</div>
+                    <div class="metric-label">Expected IPO</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-card no-break">
+            <div class="company-header">
+                <img src="https://logo.clearbit.com/stripe.com" alt="Stripe" class="company-logo">
+                <div class="company-info">
+                    <h3>Stripe</h3>
+                    <div class="company-meta">Financial Technology</div>
+                    <span class="valuation-badge">$65B Valuation</span>
+                </div>
+            </div>
+
+            <div class="company-description">
+                The fintech colossus powering online payments for millions of businesses worldwide. Processes $1 trillion in payment volume with positive cash flow. Significant room to capture market share from competitors as e-commerce continues its global expansion.
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value positive">$1T</div>
+                    <div class="metric-label">Payment Volume</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">+CF</div>
+                    <div class="metric-label">Cash Flow Positive</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">2025</div>
+                    <div class="metric-label">Expected IPO</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            Kumbra Capital | Confidential
+            <span class="page-number">3</span>
+        </div>
+    </div>
+
+    <!-- PAGE 4: MORE IPOs TO WATCH -->
+    <div class="page content-page">
+        <div class="featured-card no-break">
+            <div class="company-header">
+                <img src="https://logo.clearbit.com/plaid.com" alt="Plaid" class="company-logo">
+                <div class="company-info">
+                    <h3>Plaid</h3>
+                    <div class="company-meta">Financial Technology</div>
+                    <span class="valuation-badge">$13B Valuation</span>
+                </div>
+            </div>
+
+            <div class="company-description">
+                The hidden power behind digital banking used by over half of all Americans. Revenue growth of 25%+ in 2024. Identity verification product usage surged 400%. Hired first-ever CFO and president who helped Cloudflare with its IPO.
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value positive">50%</div>
+                    <div class="metric-label">US Market Share</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value positive">400%</div>
+                    <div class="metric-label">ID Verification Growth</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">2026</div>
+                    <div class="metric-label">Expected IPO</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="company-grid">
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/discord.com" alt="Discord" class="small-logo">
+                <h4>Discord</h4>
+                <div class="meta">Tech / Social Media • $15B</div>
+                <p style="font-size: 13px; color: #475569; margin-top: 10px;">200M users. Revenue from premium subscriptions without ads. CFO led Pinterest's $13B IPO.</p>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/klarna.com" alt="Klarna" class="small-logo">
+                <h4>Klarna</h4>
+                <div class="meta">FinTech • $15B</div>
+                <p style="font-size: 13px; color: #475569; margin-top: 10px;">37M US users. Buy-now-pay-later leader. Filed for IPO with SEC November 2024.</p>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/chime.com" alt="Chime" class="small-logo">
+                <h4>Chime</h4>
+                <div class="meta">FinTech • $25B</div>
+                <p style="font-size: 13px; color: #475569; margin-top: 10px;">38M customers. $1.3B revenue in 2023, up 30%. Confidentially filed for IPO.</p>
+            </div>
+
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/skims.com" alt="Skims" class="small-logo">
+                <h4>Skims</h4>
+                <div class="meta">Retail / Fashion • $4B</div>
+                <p style="font-size: 13px; color: #475569; margin-top: 10px;">Shapewear empire. Valuation grew from $3.2B to $4B. Cult brand status.</p>
+            </div>
+        </div>
+
+        <div class="company-grid" style="margin-top: 20px;">
+            <div class="company-card no-break">
+                <img src="https://logo.clearbit.com/impossiblefoods.com" alt="Impossible Foods" class="small-logo">
+                <h4>Impossible Foods</h4>
+                <div class="meta">Food Tech • $7B</div>
+                <p style="font-size: 13px; color: #475569; margin-top: 10px;">Plant-based protein leader. Partnerships with Burger King, McDonald's. Thousands of retail stores.</p>
+            </div>
+
+            <div class="company-card no-break" style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); border: 2px solid #1e293b;">
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 48px; margin-bottom: 10px;">📊</div>
+                    <h4 style="margin-bottom: 10px;">Strong Pipeline</h4>
+                    <p style="font-size: 14px; color: #64748b;">Multiple companies preparing for 2025-2026 IPOs</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            Kumbra Capital | Confidential
+            <span class="page-number">4</span>
+        </div>
+    </div>
+
+    <!-- PAGE 5: WHY PRE-IPO & CONTACT -->
+    <div class="page content-page">
+        <div class="page-header">
+            <h2 class="page-title">Why Pre-IPO Investing?</h2>
+            <p class="page-description">Access opportunities typically reserved for institutional investors</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">📈</div>
+                <h4>Higher Return Potential</h4>
+                <p>Access companies at lower valuations before public market premiums. Historical IPO winners have delivered 100%+ returns.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h4>Exclusive Access</h4>
+                <p>Invest in companies typically reserved for institutional investors and venture capital firms.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">⏱️</div>
+                <h4>6-24 Month Horizons</h4>
+                <p>Typically shorter investment timeframes compared to traditional private equity investments.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔒</div>
+                <h4>Vetted Opportunities</h4>
+                <p>Rigorous selection process ensures only the highest quality companies with strong fundamentals.</p>
+            </div>
+        </div>
+
+        <div class="returns-box no-break">
+            <h3>Example Returns Scenario</h3>
+            <div class="returns-item">
+                <span class="returns-label">Initial Investment</span>
+                <span class="returns-value">$50,000</span>
+            </div>
+            <div class="returns-item">
+                <span class="returns-label">Conservative Return (2x)</span>
+                <span class="returns-value positive">$100,000</span>
+            </div>
+            <div class="returns-item">
+                <span class="returns-label">Strong Performer (3x)</span>
+                <span class="returns-value positive">$150,000</span>
+            </div>
+            <div class="returns-item">
+                <span class="returns-label">Exceptional Winner (4x+)</span>
+                <span class="returns-value positive">$200,000+</span>
+            </div>
+        </div>
+
+        <div class="cta-box no-break">
+            <h2>Ready to Get Started?</h2>
+            <p>Contact us today to discuss exclusive pre-IPO investment opportunities</p>
+
+            <img src="https://kumbracapital.com/logolight.png" alt="Kumbra Capital" class="cta-logo">
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    📧 <a href="mailto:info@kumbracapital.com">info@kumbracapital.com</a>
+                </div>
+                <div class="contact-item">
+                    📞 <a href="tel:+442030510700">+44 (0)20 3051 0700</a>
+                </div>
+                <div class="contact-item">
+                    🌐 <a href="https://kumbracapital.com">www.kumbracapital.com</a>
+                </div>
+                <div class="contact-item">
+                    📍 124 City Road, London EC1V 2NX, UK
+                </div>
+            </div>
+        </div>
+
+        <div class="disclaimer no-break">
+            <p><strong>DISCLAIMER:</strong> This document is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. The value of investments can go down as well as up and you may not get back the full amount invested. Past performance is not a guide to future performance. Pre-IPO investments are high-risk and suitable only for sophisticated investors who can afford to lose their entire investment. All investment decisions should be made in consultation with a qualified financial advisor. Kumbra Capital Ltd | Company Number: 08257360 | LEI: 213800SWT61W51KLMJ18</p>
+        </div>
+
+        <div class="page-footer">
+            Kumbra Capital | Confidential
+            <span class="page-number">5</span>
+        </div>
+    </div>
+
+</body>
+</html>

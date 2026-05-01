@@ -1,0 +1,68 @@
+Subject: Identity Verification Required (KYC)
+Preview: Please upload your ID and proof of address documents
+
+---
+
+Dear {{client_first_name}},
+
+Thank you for submitting your account application. The next step is to verify your identity in accordance with UK anti-money laundering regulations.
+
+We need you to provide the following documents via our secure upload portal:
+
+REQUIRED DOCUMENTS
+
+1. PROOF OF IDENTITY (choose one):
+   - Valid passport (photo page)
+   - UK/EU driving licence (both sides)
+   - National identity card (both sides)
+
+2. PROOF OF ADDRESS (dated within last 3 months, choose one):
+   - Utility bill (gas, electric, water, landline)
+   - Bank statement or credit card statement
+   - Council tax bill
+   - HMRC tax notification
+
+IMPORTANT: Documents must be clear, in colour, and show all four corners. We cannot accept mobile phone bills or screenshots.
+
+UPLOAD YOUR DOCUMENTS
+
+Secure upload link: {{secure_upload_link}}
+
+This link is personal to you and expires in 14 days.
+
+WHY WE NEED THIS
+
+UK law requires us to verify the identity of all clients before facilitating investments. This protects you, Kumbra Capital, and the integrity of the financial system.
+
+SECURITY & PRIVACY
+
+- Documents are encrypted in transit and at rest
+- Access is restricted to authorised compliance personnel only
+- We never share your documents with third parties (except where required by law)
+- Documents are stored securely in the UK
+
+DEADLINE
+
+Please upload your documents by {{kyc_deadline_date}} to maintain your allocation. Verification typically takes 1-2 business days after receipt of complete documents.
+
+HAVING TROUBLE?
+
+If you're unable to access the upload portal or have questions about acceptable documents, please email {{support_email}} or call {{support_phone}}.
+
+Best regards,
+Compliance Team
+Kumbra Capital
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+
+---
+
+REGULATORY NOTICE
+
+Kumbra Capital is required to conduct customer due diligence under The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017. We cannot proceed with your investment until satisfactory verification is completed.
+
+Your personal data is processed in accordance with UK GDPR. Documents will be retained for regulatory compliance purposes (minimum 5 years after account closure).

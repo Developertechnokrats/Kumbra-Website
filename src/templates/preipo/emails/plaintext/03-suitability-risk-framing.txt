@@ -1,0 +1,65 @@
+Subject: Important Suitability and Risk Information
+Preview: Understanding whether pre-IPO investments are suitable for you
+
+---
+
+Dear {{client_first_name}},
+
+Before we proceed with any investment opportunity, it's essential that you understand whether this type of investment may be suitable for your circumstances, and the significant risks involved.
+
+WHO SHOULD CONSIDER THESE INVESTMENTS?
+
+Pre-IPO and private secondary investments are typically suitable for:
+- High-net-worth individuals with substantial investment experience
+- Sophisticated investors comfortable with illiquidity and higher risk
+- Those who can afford to lose their entire investment
+- Investors with a long-term horizon (typically 3-7+ years)
+- Individuals seeking portfolio diversification (not concentration)
+
+KEY RISKS YOU MUST UNDERSTAND
+
+1. ILLIQUIDITY: Your capital will be locked up. There is no active secondary market. You may not be able to sell your investment for years, if at all.
+
+2. TOTAL LOSS OF CAPITAL: Private companies can fail. You could lose 100% of your investment.
+
+3. NO GUARANTEED EXIT: IPOs may be delayed, cancelled, or never occur. Acquisitions are not guaranteed.
+
+4. LIMITED INFORMATION: Private companies disclose less than public companies. Information asymmetry exists.
+
+5. VALUATION RISK: Private company valuations are subjective and may not reflect true value.
+
+6. SPV STRUCTURE: You hold an interest in an SPV, not direct shares. This adds a layer of complexity and fees.
+
+7. NO REGULATORY PROTECTION: Private investments lack the investor protections of regulated markets.
+
+8. CONCENTRATION RISK: A single private investment should represent only a small portion of your overall portfolio.
+
+SUITABILITY QUESTIONNAIRE
+
+To help ensure this investment approach aligns with your circumstances, we ask that you complete a brief suitability questionnaire. This is for your protection and ours.
+
+Complete the questionnaire here: {{suitability_questionnaire_url}}
+(This typically takes 3-5 minutes to complete)
+
+OUR COMMITMENT TO TRANSPARENCY
+
+We do not promise returns, guarantee IPOs, or use hype-driven marketing. We present opportunities with balanced, factual information and encourage investors to conduct their own due diligence. If an investment is not suitable for your circumstances, we will respectfully decline to proceed.
+
+If you have any questions or concerns, please don't hesitate to reach out. We're here to ensure you have all the information needed to make an informed decision.
+
+Best regards,
+The Kumbra Capital Team
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+
+---
+
+IMPORTANT DISCLAIMER
+
+This email is for informational purposes only and does not constitute investment advice, a recommendation, or an offer to buy or sell any security. Kumbra Capital is not authorised to provide investment advice.
+
+Private company investments are illiquid, high-risk, and suitable only for sophisticated investors. You may lose all of your invested capital. No guarantee is made regarding IPO timing, valuation, pricing, or occurrence. Past performance is not indicative of future results.

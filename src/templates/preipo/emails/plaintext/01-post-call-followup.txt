@@ -1,0 +1,51 @@
+Subject: Thank You - Pre-IPO Investment Opportunity
+Preview: Thank you for your interest in accessing late-stage private investments
+
+---
+
+Dear {{client_first_name}},
+
+Thank you for your interest in accessing late-stage private investment opportunities through Kumbra Capital.
+
+As discussed, we facilitate selective access to pre-IPO and private secondary investments when opportunities become available. Given the illiquid and higher-risk nature of these investments, we believe it's important that prospective investors understand the structure, risks, and process thoroughly.
+
+INVESTOR OVERVIEW GUIDE
+
+We've prepared a comprehensive guide that explains:
+- How pre-IPO secondary investments work
+- The SPV (Special Purpose Vehicle) structure
+- Key risks and liquidity considerations
+- Our step-by-step process
+- Fees and costs transparency
+
+Download the guide here: {{overview_guide_url}}
+
+If you'd like to discuss any questions or arrange a follow-up conversation, please book a convenient time: {{booking_link}}
+
+When an opportunity arises that may be suitable, we'll reach out with details. Please note that allocations are subject to availability and may be time-sensitive.
+
+IMPORTANT RISK NOTICE
+
+Investments in private companies are illiquid and high-risk. Capital is at risk. There is no guaranteed exit via IPO or otherwise, and the value of your investment could fall to zero. These investments are suitable only for sophisticated investors who can afford to lose their entire investment.
+
+We look forward to potentially working with you.
+
+Best regards,
+The Kumbra Capital Team
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+Web: www.kumbracapital.com
+
+---
+
+IMPORTANT DISCLAIMER
+
+This email is for informational purposes only and does not constitute investment advice, a recommendation, or an offer to buy or sell any security. Kumbra Capital is not authorised to provide investment advice. All investments carry risk, and past performance is not indicative of future results.
+
+Private company investments are illiquid, high-risk, and suitable only for sophisticated investors. You may lose all of your invested capital. No guarantee is made regarding IPO timing, pricing, or occurrence.
+
+Kumbra Capital is a trading name of Kumbra Capital Limited. Registered in England and Wales. Registered office: {{registered_office_address}}.

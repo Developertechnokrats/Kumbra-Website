@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Complete - Contract Note</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Investment Complete ✓</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>We're pleased to confirm that your investment in <strong>{{opportunity_name}}</strong> has been completed successfully.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Investment Confirmation</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Opportunity:</strong></td>
+                        <td>{{opportunity_name}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SPV/Entity:</strong></td>
+                        <td>{{spv_name}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Investment Amount:</strong></td>
+                        <td style="font-weight: 600;">{{currency}}{{allocation_amount}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Units/Interests:</strong></td>
+                        <td>{{units_allocated}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Trade Date:</strong></td>
+                        <td>{{trade_date}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Settlement Date:</strong></td>
+                        <td>{{settlement_date}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reference Number:</strong></td>
+                        <td style="font-family: monospace;">{{trade_reference}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Your Documents</h3>
+            <p>Attached to this email, you'll find:</p>
+            <ol>
+                <li><strong>Contract Note / Trade Confirmation</strong> – Official confirmation of your investment</li>
+                <li><strong>Statement of Holdings</strong> – Showing your SPV interest/units</li>
+            </ol>
+
+            <div class="button-container">
+                <a href="{{client_portal_url}}" class="button" style="color: white;">View in Client Portal</a>
+            </div>
+
+            <h3 style="color: #2c5f8d;">What Happens Next?</h3>
+
+            <p><strong>In the next 14 days:</strong></p>
+            <ul>
+                <li>You'll receive a comprehensive Completion Pack with all signed documentation</li>
+                <li>Your investment will appear in your client portal</li>
+                <li>You'll be added to our investor update distribution list</li>
+            </ul>
+
+            <p><strong>Ongoing:</strong></p>
+            <ul>
+                <li><strong>Quarterly updates:</strong> We'll share updates on the underlying investment (subject to information availability)</li>
+                <li><strong>Annual statements:</strong> Tax reporting documents will be provided each April</li>
+                <li><strong>Liquidity events:</strong> If a tender offer, IPO, or exit opportunity arises, we'll contact you with details</li>
+            </ul>
+
+            <div class="info-box">
+                <p class="info-box-title">Important Reminders</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Long-term holding:</strong> This is an illiquid investment. Be prepared to hold for 3-7+ years.</li>
+                    <li><strong>No active market:</strong> You cannot sell your SPV interest freely. Any transfers require SPV manager approval.</li>
+                    <li><strong>Risk remains:</strong> The value may go down as well as up, and you could lose your entire investment.</li>
+                    <li><strong>Tax:</strong> Please consult your tax adviser regarding the treatment of this investment.</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Stay Connected</h3>
+            <p>You can access your investment details, documents, and updates anytime via your client portal:</p>
+
+            <div class="button-container">
+                <a href="{{client_portal_url}}" class="button button-secondary" style="color: white;">Client Portal</a>
+            </div>
+
+            <p>Thank you for investing with Kumbra Capital. We're committed to keeping you informed throughout your investment journey.</p>
+
+            <p>If you have any questions, please don't hesitate to reach out.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Client Services</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+                <p class="footer-text">Client Portal: {{client_portal_url}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT NOTICE</strong></p>
+                <p>This investment is illiquid, high-risk, and suitable only for sophisticated investors. The value may fall, and you could lose your entire investment. There is no guarantee of an exit event or liquidity. Past performance is not indicative of future results.</p>
+                <p>Please keep this email and all attachments for your records.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

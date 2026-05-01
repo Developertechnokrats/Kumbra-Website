@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Important Suitability and Risk Information</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Understanding Suitability and Risk</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Before we proceed with any investment opportunity, it's essential that you understand whether this type of investment may be suitable for your circumstances, and the significant risks involved.</p>
+
+            <h3 style="color: #2c5f8d;">Who Should Consider These Investments?</h3>
+            <p>Pre-IPO and private secondary investments are typically suitable for:</p>
+            <ul>
+                <li><strong>High-net-worth individuals</strong> with substantial investment experience</li>
+                <li><strong>Sophisticated investors</strong> comfortable with illiquidity and higher risk</li>
+                <li>Those who can afford to <strong>lose their entire investment</strong></li>
+                <li>Investors with a <strong>long-term horizon</strong> (typically 3-7+ years)</li>
+                <li>Individuals seeking <strong>portfolio diversification</strong> (not concentration)</li>
+            </ul>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">⚠️ Key Risks You Must Understand</p>
+                <p><strong>1. Illiquidity:</strong> Your capital will be locked up. There is no active secondary market. You may not be able to sell your investment for years, if at all.</p>
+                <p><strong>2. Total Loss of Capital:</strong> Private companies can fail. You could lose 100% of your investment.</p>
+                <p><strong>3. No Guaranteed Exit:</strong> IPOs may be delayed, cancelled, or never occur. Acquisitions are not guaranteed.</p>
+                <p><strong>4. Limited Information:</strong> Private companies disclose less than public companies. Information asymmetry exists.</p>
+                <p><strong>5. Valuation Risk:</strong> Private company valuations are subjective and may not reflect true value.</p>
+                <p><strong>6. SPV Structure:</strong> You hold an interest in an SPV, not direct shares. This adds a layer of complexity and fees.</p>
+                <p><strong>7. No Regulatory Protection:</strong> Private investments lack the investor protections of regulated markets.</p>
+                <p style="margin-bottom: 0;"><strong>8. Concentration Risk:</strong> A single private investment should represent only a small portion of your overall portfolio.</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Suitability Questionnaire</h3>
+            <p>To help ensure this investment approach aligns with your circumstances, we ask that you complete a brief suitability questionnaire. This is for your protection and ours.</p>
+
+            <div class="button-container">
+                <a href="{{suitability_questionnaire_url}}" class="button" style="color: white;">Complete Suitability Questionnaire</a>
+            </div>
+
+            <p class="text-small text-muted" style="text-align: center;">This typically takes 3-5 minutes to complete.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Our Commitment to Transparency</p>
+                <p style="margin-bottom: 0;">We do not promise returns, guarantee IPOs, or use hype-driven marketing. We present opportunities with balanced, factual information and encourage investors to conduct their own due diligence. If an investment is not suitable for your circumstances, we will respectfully decline to proceed.</p>
+            </div>
+
+            <p>If you have any questions or concerns, please don't hesitate to reach out. We're here to ensure you have all the information needed to make an informed decision.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Questions?</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT DISCLAIMER</strong></p>
+                <p>This email is for informational purposes only and does not constitute investment advice, a recommendation, or an offer to buy or sell any security. Kumbra Capital is not authorised to provide investment advice.</p>
+                <p>Private company investments are illiquid, high-risk, and suitable only for sophisticated investors. You may lose all of your invested capital. No guarantee is made regarding IPO timing, valuation, pricing, or occurrence. Past performance is not indicative of future results.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

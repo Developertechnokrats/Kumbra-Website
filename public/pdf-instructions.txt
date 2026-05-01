@@ -1,0 +1,36 @@
+HOW TO CONVERT THE BROCHURE TO PDF
+=====================================
+
+The Pre-IPO brochure has been created as a print-optimized HTML file that can be easily converted to PDF.
+
+METHOD 1: Using Your Web Browser (Recommended)
+-----------------------------------------------
+1. Open the file: /tmp/cc-agent/58016694/project/public/preipo-brochure.html in any web browser
+2. Press Ctrl+P (Windows/Linux) or Cmd+P (Mac) to open Print dialog
+3. Select "Save as PDF" or "Print to PDF" as the destination
+4. Recommended settings:
+   - Paper size: A4
+   - Margins: None
+   - Background graphics: ON (important for colors)
+   - Headers and footers: OFF
+5. Click "Save" and choose your location
+
+METHOD 2: Using the Dev Server
+-------------------------------
+1. Start the dev server: npm run dev
+2. Navigate to: http://localhost:5173/preipo-brochure.html
+3. Follow the same Print to PDF steps as Method 1
+
+METHOD 3: Command Line (if wkhtmltopdf is available)
+----------------------------------------------------
+wkhtmltopdf --page-size A4 --margin-top 0 --margin-bottom 0 --margin-left 0 --margin-right 0 --enable-local-file-access preipo-brochure.html preipo-brochure.pdf
+
+The brochure is fully styled with:
+- Kumbra brand colors (dark slate #1e293b and grey #64748b)
+- 5 professional pages optimized for A4 printing
+- All company logos via Clearbit API
+- Premium gradient backgrounds
+- Print-safe page breaks
+- High-quality layout and typography
+
+File location: /tmp/cc-agent/58016694/project/public/preipo-brochure.html

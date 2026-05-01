@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Opening Instructions</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Open Your Investment Account</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>To proceed with your investment in {{opportunity_name}}, we need to open an account for you. This is a straightforward process that typically takes 10-15 minutes.</p>
+
+            <h3 style="color: #2c5f8d;">What You'll Need</h3>
+            <ul>
+                <li>Personal details (name, date of birth, nationality, contact information)</li>
+                <li>Residential address</li>
+                <li>Employment details and source of wealth information</li>
+                <li>Bank account details (for receiving future distributions)</li>
+                <li>Emergency contact information</li>
+            </ul>
+
+            <div class="button-container">
+                <a href="{{account_opening_form_url}}" class="button" style="color: white;">Open Your Account</a>
+            </div>
+
+            <div class="info-box">
+                <p class="info-box-title">What Happens Next?</p>
+                <p style="margin-bottom: 0;">Once you submit your account application:</p>
+                <ol style="margin-top: 8px; margin-bottom: 0;">
+                    <li>We'll review your information (typically within 24 hours)</li>
+                    <li>You'll receive an email requesting identity verification documents (KYC)</li>
+                    <li>After KYC is approved, we'll send the investment documents for signature</li>
+                    <li>Finally, you'll receive funding instructions</li>
+                </ol>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Data Protection</h3>
+            <p>Your personal information is handled in accordance with UK GDPR and our Privacy Policy. We use bank-grade encryption to protect your data, and information is stored securely on servers in the UK.</p>
+
+            <p class="text-small text-muted">By proceeding, you consent to Kumbra Capital processing your personal data for the purposes of account opening, KYC verification, investment execution, and ongoing client communication.</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">⏰ Action Required</p>
+                <p style="margin-bottom: 0;">To maintain your allocation reservation, please complete your account application by <strong>{{account_deadline_date}}</strong>. If you have any questions or need assistance, please reach out to our support team.</p>
+            </div>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Need Help?</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+                <p class="footer-text">Support hours: Monday-Friday, 9am-6pm GMT</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>PRIVACY NOTICE</strong></p>
+                <p>Kumbra Capital processes personal data in accordance with the UK General Data Protection Regulation (UK GDPR). Your information will be used solely for account administration, regulatory compliance, and investment-related purposes. For full details, please see our Privacy Policy at www.kumbracapital.com/privacy</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

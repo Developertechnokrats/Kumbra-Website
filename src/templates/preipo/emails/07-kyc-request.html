@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identity Verification Required</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Identity Verification Required (KYC)</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Thank you for submitting your account application. The next step is to verify your identity in accordance with UK anti-money laundering regulations.</p>
+
+            <p>We need you to provide the following documents via our secure upload portal:</p>
+
+            <div class="info-box">
+                <p class="info-box-title">📄 Required Documents</p>
+
+                <p><strong>1. Proof of Identity (choose one):</strong></p>
+                <ul style="margin-top: 4px;">
+                    <li>Valid passport (photo page)</li>
+                    <li>UK/EU driving licence (both sides)</li>
+                    <li>National identity card (both sides)</li>
+                </ul>
+
+                <p style="margin-top: 16px;"><strong>2. Proof of Address (dated within last 3 months, choose one):</strong></p>
+                <ul style="margin-top: 4px;">
+                    <li>Utility bill (gas, electric, water, landline)</li>
+                    <li>Bank statement or credit card statement</li>
+                    <li>Council tax bill</li>
+                    <li>HMRC tax notification</li>
+                </ul>
+
+                <p style="margin-top: 16px;" class="text-small text-muted"><em>Documents must be clear, in colour, and show all four corners. We cannot accept mobile phone bills or screenshots.</em></p>
+            </div>
+
+            <div class="button-container">
+                <a href="{{secure_upload_link}}" class="button" style="color: white;">Upload Documents Securely</a>
+            </div>
+
+            <p class="text-small text-muted" style="text-align: center;">Your unique upload link: {{secure_upload_link}}<br>This link is personal to you and expires in 14 days.</p>
+
+            <h3 style="color: #2c5f8d;">Why We Need This</h3>
+            <p>UK law requires us to verify the identity of all clients before facilitating investments. This protects you, Kumbra Capital, and the integrity of the financial system.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">🔒 Security & Privacy</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>Documents are encrypted in transit and at rest</li>
+                    <li>Access is restricted to authorised compliance personnel only</li>
+                    <li>We never share your documents with third parties (except where required by law)</li>
+                    <li>Documents are stored securely in the UK</li>
+                </ul>
+            </div>
+
+            <div class="warning-box">
+                <p class="info-box-title">⏰ Deadline</p>
+                <p style="margin-bottom: 0;">Please upload your documents by <strong>{{kyc_deadline_date}}</strong> to maintain your allocation. Verification typically takes 1-2 business days after receipt of complete documents.</p>
+            </div>
+
+            <p><strong>Having trouble?</strong> If you're unable to access the upload portal or have questions about acceptable documents, please email {{support_email}} or call {{support_phone}}.</p>
+
+            <p>Best regards,<br>
+            <strong>Compliance Team</strong><br>
+            Kumbra Capital</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Compliance Support</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>REGULATORY NOTICE</strong></p>
+                <p>Kumbra Capital is required to conduct customer due diligence under The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017. We cannot proceed with your investment until satisfactory verification is completed.</p>
+                <p>Your personal data is processed in accordance with UK GDPR. Documents will be retained for regulatory compliance purposes (minimum 5 years after account closure).</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

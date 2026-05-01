@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Confirmation / Contract Note</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body>
+    <div class="document-container">
+        <div class="document-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="logo">
+            <h1 class="document-title">Trade Confirmation / Contract Note</h1>
+            <p class="document-subtitle">Official Confirmation of Investment</p>
+        </div>
+
+        <div class="info-box">
+            <p class="info-box-title">✓ Investment Complete</p>
+            <p style="margin-bottom: 0;">This Contract Note confirms the successful completion of your investment. Please retain this document for your records and for tax reporting purposes.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Investor Details</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 35%;"><strong>Investor Name:</strong></td>
+                    <td>{{client_first_name}} {{client_last_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Account Number:</strong></td>
+                    <td>{{client_account_number}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Contact Email:</strong></td>
+                    <td>{{client_email}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Address:</strong></td>
+                    <td>{{client_address}}</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Investment Summary</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 35%;"><strong>Opportunity Name:</strong></td>
+                    <td>{{opportunity_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Underlying Company:</strong></td>
+                    <td>{{issuer_company}}</td>
+                </tr>
+                <tr>
+                    <td><strong>SPV Entity:</strong></td>
+                    <td>{{spv_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Investment Structure:</strong></td>
+                    <td>{{structure_type}}</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Transaction Details</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th style="text-align: right;">Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Trade Date</strong></td>
+                        <td style="text-align: right;">{{trade_date}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Settlement Date</strong></td>
+                        <td style="text-align: right;">{{settlement_date}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Transaction Reference</strong></td>
+                        <td style="text-align: right; font-family: monospace;">{{trade_reference}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Payment Reference</strong></td>
+                        <td style="text-align: right; font-family: monospace;">{{payment_reference}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Investment Breakdown</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th style="text-align: right;">Amount ({{currency}})</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Investment Amount</td>
+                        <td style="text-align: right; font-weight: 600;">{{allocation_amount}}</td>
+                    </tr>
+                    <tr>
+                        <td>Less: Setup Fee ({{setup_fee_percentage}}%)</td>
+                        <td style="text-align: right;">({{setup_fee_amount}})</td>
+                    </tr>
+                    <tr>
+                        <td>Less: Placement Fee ({{placement_fee_percentage}}%)</td>
+                        <td style="text-align: right;">({{placement_fee_amount}})</td>
+                    </tr>
+                    <tr style="border-top: 2px solid #1e3a5f;">
+                        <td><strong>Net Investment into SPV</strong></td>
+                        <td style="text-align: right; font-weight: 700; font-size: 16px;">{{net_investment_amount}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>SPV Interests Allocated</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 35%;"><strong>Units/Interests Allocated:</strong></td>
+                    <td style="font-weight: 700; font-size: 16px;">{{units_allocated}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Price per Unit:</strong></td>
+                    <td>{{currency}}{{price_per_unit}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Your Ownership %:</strong></td>
+                    <td>{{ownership_percentage}}% of SPV</td>
+                </tr>
+                <tr>
+                    <td><strong>Underlying Shares (Equivalent):</strong></td>
+                    <td>~{{underlying_shares_equivalent}} shares of {{issuer_company}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Share Class:</strong></td>
+                    <td>{{share_class}}</td>
+                </tr>
+            </table>
+
+            <p class="text-small text-muted">Note: You hold units/interests in the SPV entity, not direct shares in {{issuer_company}}. The underlying share equivalency is indicative based on the SPV's holdings.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Ongoing Fees</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Fee Type</th>
+                        <th>Rate</th>
+                        <th>Frequency</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Management Fee</td>
+                        <td>{{management_fee_percentage}}% p.a.</td>
+                        <td>Annual (deducted from SPV assets)</td>
+                    </tr>
+                    <tr>
+                        <td>Performance Fee</td>
+                        <td>{{performance_fee_percentage}}% of gains</td>
+                        <td>Upon exit (if profitable)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="text-small">Full fee details are contained in your subscription agreement and SPV documentation.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Key Investment Terms</h2>
+
+            <h3>Liquidity & Transferability</h3>
+            <ul>
+                <li>This investment is <strong>illiquid</strong></li>
+                <li>SPV interests cannot be freely transferred without manager approval</li>
+                <li>There is no active secondary market for your SPV interests</li>
+                <li>Expected holding period: {{expected_holding_period}}</li>
+            </ul>
+
+            <h3>Rights & Governance</h3>
+            <ul>
+                <li>You hold an economic interest in the SPV (not direct shares in {{issuer_company}})</li>
+                <li>Limited voting rights (typically limited to major SPV decisions)</li>
+                <li>No direct control over {{issuer_company}} operations or decisions</li>
+                <li>Information rights subject to availability and SPV manager discretion</li>
+            </ul>
+
+            <h3>Exit Scenarios</h3>
+            <ul>
+                <li>Proceeds distributed upon a liquidity event (IPO, acquisition, secondary sale)</li>
+                <li>Timing and occurrence of exits are uncertain and not guaranteed</li>
+                <li>Lock-up periods may apply following an IPO</li>
+                <li>Distributions subject to SPV fees and costs</li>
+            </ul>
+        </div>
+
+        <div class="section section-border">
+            <h2>Tax Information</h2>
+
+            <p><strong>Cost Basis for Tax Purposes:</strong> {{currency}}{{tax_cost_basis}}</p>
+            <p><strong>Acquisition Date:</strong> {{settlement_date}}</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">Tax Reporting</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>You are responsible for reporting this investment for tax purposes</li>
+                    <li>Capital gains tax may apply upon exit</li>
+                    <li>Consult a qualified tax adviser regarding your personal circumstances</li>
+                    <li>We will provide annual tax statements and exit tax documentation</li>
+                    <li>For UK investors: Report on Self-Assessment if required</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section section-border">
+            <h2>Important Reminders</h2>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">⚠️ Risk Warnings</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Capital at Risk:</strong> You may lose your entire investment</li>
+                    <li><strong>Illiquid:</strong> No ability to access capital until exit event (if any)</li>
+                    <li><strong>No Guaranteed Exit:</strong> IPO, acquisition, or other liquidity not assured</li>
+                    <li><strong>Long-Term Hold:</strong> Expect to hold for 3-7+ years, possibly longer</li>
+                    <li><strong>Information Limited:</strong> {{issuer_company}} is private and not required to disclose information publicly</li>
+                    <li><strong>No Regulatory Protection:</strong> Not protected by FSCS or FCA conduct rules</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section section-border">
+            <h2>What Happens Next</h2>
+
+            <h3>Immediate Next Steps</h3>
+            <ol>
+                <li><strong>Completion Pack:</strong> You'll receive a comprehensive Completion Pack within 14 days containing:
+                    <ul>
+                        <li>Signed subscription agreement</li>
+                        <li>SPV governing documents</li>
+                        <li>Statement of Holdings</li>
+                        <li>Welcome letter from SPV manager</li>
+                    </ul>
+                </li>
+                <li><strong>Client Portal Access:</strong> View your investment online at {{client_portal_url}}</li>
+            </ol>
+
+            <h3>Ongoing Communication</h3>
+            <ul>
+                <li><strong>Quarterly Updates:</strong> Investor updates (subject to information availability)</li>
+                <li><strong>Annual Statements:</strong> Holdings and performance summary</li>
+                <li><strong>Tax Documents:</strong> Issued each April for prior tax year</li>
+                <li><strong>Liquidity Events:</strong> Immediate notification if exit opportunities arise</li>
+            </ul>
+        </div>
+
+        <div class="section section-border">
+            <h2>Contact & Support</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td style="width: 35%;"><strong>Client Services:</strong></td>
+                    <td>{{support_email}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Phone:</strong></td>
+                    <td>{{support_phone}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Client Portal:</strong></td>
+                    <td><a href="{{client_portal_url}}">{{client_portal_url}}</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Office Hours:</strong></td>
+                    <td>Monday-Friday, 9:00am - 6:00pm GMT</td>
+                </tr>
+            </table>
+
+            <p>If you have any questions or concerns about your investment, please don't hesitate to contact us.</p>
+        </div>
+
+        <div class="info-box">
+            <p class="info-box-title">Thank You</p>
+            <p style="margin-bottom: 0;">Thank you for investing with Kumbra Capital. We're committed to keeping you informed throughout your investment journey and providing professional, transparent service.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Authorised Signature</h2>
+
+            <table style="width: 100%; margin-top: 24px;">
+                <tr>
+                    <td style="width: 50%; vertical-align: top;">
+                        <p><strong>For and on behalf of Kumbra Capital Limited:</strong></p>
+                        <div style="margin-top: 60px; border-bottom: 1px solid #1a1a1a;"></div>
+                        <p class="text-small">Authorised Signatory</p>
+                        <p class="text-small">Date: {{signature_date}}</p>
+                    </td>
+                    <td style="width: 50%;"></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="document-footer" style="margin-top: 64px;">
+            <p><strong>Kumbra Capital Limited</strong></p>
+            <p>Company Number: {{company_number}} | Registered in England and Wales</p>
+            <p>Registered Office: {{registered_office_address}}</p>
+            <p>Email: {{support_email}} | Phone: {{support_phone}} | Web: www.kumbracapital.com</p>
+            <p class="text-muted" style="margin-top: 16px;">This Contract Note is a legally binding confirmation of your investment. Please retain for your records. This investment is high-risk, illiquid, and suitable only for sophisticated investors. Capital is at risk.</p>
+            <p class="text-muted">Contract Note Reference: {{trade_reference}} | Issued: {{issue_date}}</p>
+        </div>
+    </div>
+</body>
+</html>

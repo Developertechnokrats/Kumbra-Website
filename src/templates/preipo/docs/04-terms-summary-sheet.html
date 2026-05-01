@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms Summary Sheet</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body>
+    <div class="document-container">
+        <div class="document-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="logo">
+            <h1 class="document-title">Terms Summary Sheet</h1>
+            <p class="document-subtitle">{{opportunity_name}}</p>
+            <p class="text-muted text-small">{{document_date}}</p>
+        </div>
+
+        <div class="warning-box">
+            <p class="info-box-title">⚠️ Important Notice</p>
+            <p style="margin-bottom: 0;">This Terms Summary provides key information about this investment opportunity. It is not a complete description of all terms. Full details are contained in the subscription documentation. This document does not constitute an offer or investment advice.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Investment Overview</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Opportunity Name:</strong></td>
+                    <td>{{opportunity_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Underlying Company:</strong></td>
+                    <td>{{issuer_company}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Sector:</strong></td>
+                    <td>{{sector}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Company Description:</strong></td>
+                    <td>{{company_description}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Headquarters:</strong></td>
+                    <td>{{company_headquarters}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Founded:</strong></td>
+                    <td>{{company_founded_year}}</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Transaction Structure</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Structure Type:</strong></td>
+                    <td>{{structure_type}} (e.g., SPV Limited Partnership)</td>
+                </tr>
+                <tr>
+                    <td><strong>SPV Entity Name:</strong></td>
+                    <td>{{spv_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>SPV Manager:</strong></td>
+                    <td>{{spv_manager_name}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Transaction Type:</strong></td>
+                    <td>Secondary purchase of existing shares</td>
+                </tr>
+                <tr>
+                    <td><strong>Share Class:</strong></td>
+                    <td>{{share_class}} (e.g., Common Stock, Preferred Shares)</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Investment Terms</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Price per Share:</strong></td>
+                    <td>{{currency}}{{price_per_share}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Implied Valuation:</strong></td>
+                    <td>{{currency}}{{implied_company_valuation}} ({{valuation_descriptor}})</td>
+                </tr>
+                <tr>
+                    <td><strong>Minimum Investment:</strong></td>
+                    <td>{{currency}}{{min_investment}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Maximum Investment:</strong></td>
+                    <td>{{currency}}{{max_investment}} (subject to availability)</td>
+                </tr>
+                <tr>
+                    <td><strong>Total SPV Raise Target:</strong></td>
+                    <td>{{currency}}{{spv_total_target}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Currency:</strong></td>
+                    <td>{{currency}}</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-border">
+            <h2>Fees & Costs</h2>
+
+            <h3>Initial Fees</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Fee Type</th>
+                        <th style="text-align: right;">Rate/Amount</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Setup Fee</td>
+                        <td style="text-align: right;">{{setup_fee_percentage}}%</td>
+                        <td>SPV formation and initial costs</td>
+                    </tr>
+                    <tr>
+                        <td>Placement Fee</td>
+                        <td style="text-align: right;">{{placement_fee_percentage}}%</td>
+                        <td>Transaction sourcing and execution</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Ongoing Fees (Annual)</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Fee Type</th>
+                        <th style="text-align: right;">Rate/Amount</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Management Fee</td>
+                        <td style="text-align: right;">{{management_fee_percentage}}% p.a.</td>
+                        <td>SPV administration and reporting</td>
+                    </tr>
+                    <tr>
+                        <td>Administrator Fee</td>
+                        <td style="text-align: right;">{{admin_fee_amount}}</td>
+                        <td>Third-party administration (shared)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Exit Fees (Upon Liquidity)</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Fee Type</th>
+                        <th style="text-align: right;">Rate/Amount</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Performance Fee (Carry)</td>
+                        <td style="text-align: right;">{{performance_fee_percentage}}%</td>
+                        <td>Of gains above initial investment</td>
+                    </tr>
+                    <tr>
+                        <td>Transaction Costs</td>
+                        <td style="text-align: right;">Variable</td>
+                        <td>Brokerage, legal, execution costs</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="info-box" style="margin-top: 24px;">
+                <p class="info-box-title">Fee Example (Illustrative)</p>
+                <p><strong>Investment:</strong> {{currency}}50,000 | <strong>Holding Period:</strong> 5 years | <strong>Exit:</strong> 2x gross</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li>Setup Fee: {{currency}}{{example_setup_fee}}</li>
+                    <li>Annual Mgmt (5 years): {{currency}}{{example_annual_fees}}</li>
+                    <li>Performance Fee: {{currency}}{{example_performance_fee}}</li>
+                    <li><strong>Total Fees: {{currency}}{{example_total_fees}}</strong></li>
+                    <li><strong>Net Proceeds: {{currency}}{{example_net_proceeds}} ({{example_net_multiple}}x net return)</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section section-border">
+            <h2>Timeline & Deadlines</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Terms Issued:</strong></td>
+                    <td>{{terms_issued_date}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Response Deadline:</strong></td>
+                    <td style="color: #d97706; font-weight: 600;">{{response_deadline}}</td>
+                </tr>
+                <tr>
+                    <td><strong>KYC Completion Deadline:</strong></td>
+                    <td>{{kyc_deadline}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Document Signing Deadline:</strong></td>
+                    <td>{{signing_deadline}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Funding Deadline:</strong></td>
+                    <td style="color: #d97706; font-weight: 600;">{{funding_deadline}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Expected Settlement:</strong></td>
+                    <td>{{settlement_date}}</td>
+                </tr>
+            </table>
+
+            <p class="text-small text-muted">All deadlines are firm. Late submissions may result in loss of allocation.</p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Liquidity & Exit Expectations</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Expected Holding Period:</strong></td>
+                    <td>{{expected_holding_period}} (e.g., 3-7 years)</td>
+                </tr>
+                <tr>
+                    <td><strong>Potential Exit Routes:</strong></td>
+                    <td>{{exit_routes}} (e.g., IPO, acquisition, secondary sale)</td>
+                </tr>
+                <tr>
+                    <td><strong>Lock-Up Period (if IPO):</strong></td>
+                    <td>{{lockup_period_estimate}} (subject to confirmation)</td>
+                </tr>
+                <tr>
+                    <td><strong>Ability to Sell Before Exit:</strong></td>
+                    <td>Limited. SPV interests cannot be freely transferred. Manager approval required.</td>
+                </tr>
+            </table>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ No Guaranteed Exit</p>
+                <p style="margin-bottom: 0;">There is no guarantee of an IPO, acquisition, or any liquidity event. The company may remain private indefinitely. You should be prepared to hold this investment for an extended, uncertain period.</p>
+            </div>
+        </div>
+
+        <div class="section section-border">
+            <h2>Key Risks</h2>
+
+            <ul>
+                <li><strong>Illiquidity:</strong> Capital locked up for years with no ability to sell</li>
+                <li><strong>Total Loss:</strong> You could lose 100% of your investment</li>
+                <li><strong>No Guaranteed Exit:</strong> IPO or acquisition not assured</li>
+                <li><strong>Valuation Risk:</strong> Price may not reflect true value; value may decline</li>
+                <li><strong>Information Limitations:</strong> Private companies disclose limited information</li>
+                <li><strong>SPV Structure:</strong> Limited control; reliance on manager; additional fees</li>
+                <li><strong>Concentration Risk:</strong> Single company exposure</li>
+                <li><strong>Market Risk:</strong> Private market conditions can deteriorate</li>
+                <li><strong>Regulatory Risk:</strong> Limited investor protections</li>
+            </ul>
+
+            <p><strong>Full risk disclosures are provided in the Risk Acknowledgement Form and Information Memorandum.</strong></p>
+        </div>
+
+        <div class="section section-border">
+            <h2>Next Steps</h2>
+
+            <p>If you wish to proceed with this investment:</p>
+
+            <ol>
+                <li>Confirm your interest by <strong>{{response_deadline}}</strong> via email to {{support_email}}</li>
+                <li>Indicate your desired investment amount (min: {{currency}}{{min_investment}})</li>
+                <li>We'll reserve your allocation (subject to availability)</li>
+                <li>Complete account opening and KYC verification</li>
+                <li>Review and sign subscription documentation</li>
+                <li>Transfer funds by the funding deadline</li>
+            </ol>
+
+            <p><strong>Questions?</strong> Contact us at {{support_email}} or {{support_phone}}</p>
+        </div>
+
+        <div class="risk-box">
+            <p class="info-box-title" style="color: #dc2626;">⚠️ Important Disclaimers</p>
+            <ul style="margin: 8px 0 0 0;">
+                <li>This Terms Summary is for informational purposes only and does not constitute an offer or investment advice</li>
+                <li>All information is based on current knowledge and subject to change</li>
+                <li>Past performance is not indicative of future results</li>
+                <li>You must read all investment documentation before committing</li>
+                <li>Seek independent legal, tax, and financial advice</li>
+                <li>Capital is at risk; you may lose your entire investment</li>
+                <li>Allocations are subject to availability and may be reduced or withdrawn</li>
+            </ul>
+        </div>
+
+        <div class="document-footer">
+            <p><strong>Kumbra Capital Limited</strong> | Company Number: {{company_number}}</p>
+            <p>Registered Office: {{registered_office_address}}</p>
+            <p>Email: {{support_email}} | Phone: {{support_phone}}</p>
+            <p class="text-muted">This document is confidential. © {{current_year}} Kumbra Capital Limited.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunity Available - {{opportunity_name}}</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Investment Opportunity: {{opportunity_name}}</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>We have secured access to a late-stage private investment opportunity that may be of interest to you, subject to availability and suitability.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Opportunity Summary</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Company:</strong></td>
+                        <td>{{issuer_company}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sector:</strong></td>
+                        <td>{{sector}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Structure:</strong></td>
+                        <td>{{structure_type}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Minimum Investment:</strong></td>
+                        <td>{{currency}}{{min_investment}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Response Deadline:</strong></td>
+                        <td>{{deadline_datetime}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p><strong>How to Proceed:</strong></p>
+            <ol>
+                <li>Review the attached Terms Summary Sheet</li>
+                <li>Review the Risk Acknowledgement Form</li>
+                <li>If interested, confirm your indicative allocation by {{response_deadline_short}}</li>
+                <li>We'll then reserve your allocation (subject to availability) and send next steps</li>
+            </ol>
+
+            <div class="button-container">
+                <a href="{{terms_summary_url}}" class="button" style="color: white;">View Terms Summary</a>
+            </div>
+
+            <div class="warning-box">
+                <p class="info-box-title">⏰ Time-Sensitive</p>
+                <p style="margin-bottom: 0;">Allocations are limited and offered on a first-come, first-served basis. We typically see strong demand for these opportunities. If you're interested, we recommend reviewing the materials promptly and confirming your interest by <strong>{{response_deadline_short}}</strong>.</p>
+            </div>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">⚠️ Important Risk Reminders</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Illiquid investment:</strong> No ability to sell in the near term</li>
+                    <li><strong>High risk:</strong> You could lose your entire investment</li>
+                    <li><strong>No guaranteed exit:</strong> IPO timing and occurrence are uncertain</li>
+                    <li><strong>Not suitable for all investors:</strong> Only proceed if you can afford to lose this capital</li>
+                </ul>
+            </div>
+
+            <p><strong>Questions?</strong> Please reply to this email or call us at {{support_phone}}. We're happy to discuss the opportunity, structure, or process.</p>
+
+            <p><strong>Not interested?</strong> No action needed. We'll follow up only if we don't hear from you by the deadline.</p>
+
+            <p>Best regards,<br>
+            <strong>{{sender_name}}</strong><br>
+            Kumbra Capital</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Contact Us</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT DISCLAIMER</strong></p>
+                <p>This email does not constitute investment advice or a recommendation. Allocations are subject to availability and may be withdrawn or modified. Kumbra Capital does not guarantee availability of any investment or make representations regarding returns, IPO timing, or valuation.</p>
+                <p>Private company investments are illiquid, high-risk, and suitable only for sophisticated investors who can afford to lose their entire investment. There is no guarantee of an exit event, and capital is entirely at risk.</p>
+                <p>This opportunity is offered subject to full due diligence, suitability assessment, completion of KYC, and execution of subscription documentation.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

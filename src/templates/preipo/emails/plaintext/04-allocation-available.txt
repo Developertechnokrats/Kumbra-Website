@@ -1,0 +1,64 @@
+Subject: Investment Opportunity Available - {{opportunity_name}}
+Preview: Limited allocation available - response required by {{response_deadline_short}}
+
+---
+
+Dear {{client_first_name}},
+
+We have secured access to a late-stage private investment opportunity that may be of interest to you, subject to availability and suitability.
+
+OPPORTUNITY SUMMARY
+
+Company: {{issuer_company}}
+Sector: {{sector}}
+Structure: {{structure_type}}
+Minimum Investment: {{currency}}{{min_investment}}
+Response Deadline: {{deadline_datetime}}
+
+HOW TO PROCEED
+
+1. Review the attached Terms Summary Sheet
+2. Review the Risk Acknowledgement Form
+3. If interested, confirm your indicative allocation by {{response_deadline_short}}
+4. We'll then reserve your allocation (subject to availability) and send next steps
+
+View the Terms Summary here: {{terms_summary_url}}
+
+TIME-SENSITIVE
+
+Allocations are limited and offered on a first-come, first-served basis. We typically see strong demand for these opportunities. If you're interested, we recommend reviewing the materials promptly and confirming your interest by {{response_deadline_short}}.
+
+IMPORTANT RISK REMINDERS
+
+- ILLIQUID INVESTMENT: No ability to sell in the near term
+- HIGH RISK: You could lose your entire investment
+- NO GUARANTEED EXIT: IPO timing and occurrence are uncertain
+- NOT SUITABLE FOR ALL INVESTORS: Only proceed if you can afford to lose this capital
+
+QUESTIONS?
+
+Please reply to this email or call us at {{support_phone}}. We're happy to discuss the opportunity, structure, or process.
+
+NOT INTERESTED?
+
+No action needed. We'll follow up only if we don't hear from you by the deadline.
+
+Best regards,
+{{sender_name}}
+Kumbra Capital
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+
+---
+
+IMPORTANT DISCLAIMER
+
+This email does not constitute investment advice or a recommendation. Allocations are subject to availability and may be withdrawn or modified. Kumbra Capital does not guarantee availability of any investment or make representations regarding returns, IPO timing, or valuation.
+
+Private company investments are illiquid, high-risk, and suitable only for sophisticated investors who can afford to lose their entire investment. There is no guarantee of an exit event, and capital is entirely at risk.
+
+This opportunity is offered subject to full due diligence, suitability assessment, completion of KYC, and execution of subscription documentation.

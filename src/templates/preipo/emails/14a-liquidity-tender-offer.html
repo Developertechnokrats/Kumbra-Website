@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquidity Opportunity - Tender Offer</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Liquidity Opportunity: Tender Offer Available</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>We're writing to inform you of a potential liquidity opportunity for your investment in <strong>{{opportunity_name}}</strong>.</p>
+
+            <p>{{issuer_company}} has announced a tender offer / secondary transaction window that may allow you to sell some or all of your holdings, subject to terms and conditions.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Tender Offer Summary</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Your Current Holding:</strong></td>
+                        <td>{{units_held}} units ({{currency}}{{current_value_estimate}})</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tender Price:</strong></td>
+                        <td>{{currency}}{{tender_price_per_unit}} per unit</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Estimated Proceeds (if selling all):</strong></td>
+                        <td style="font-weight: 600;">{{currency}}{{estimated_gross_proceeds}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Participation Window:</strong></td>
+                        <td>{{participation_start_date}} to {{participation_end_date}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Key Terms</h3>
+            <ul>
+                <li><strong>Participation:</strong> {{participation_rules}}</li>
+                <li><strong>Minimum sale:</strong> {{min_tender_amount}}</li>
+                <li><strong>Pro-rata allocation:</strong> {{proration_details}}</li>
+                <li><strong>Settlement:</strong> Expected {{settlement_timeframe}}</li>
+                <li><strong>Fees:</strong> {{tender_fees_summary}}</li>
+            </ul>
+
+            <h3 style="color: #2c5f8d;">How to Participate</h3>
+            <ol>
+                <li>Review the attached Tender Offer Terms document carefully</li>
+                <li>Decide how many units (if any) you wish to tender</li>
+                <li>Complete the Tender Instruction Form</li>
+                <li>Submit your instruction by <strong>{{instruction_deadline}}</strong></li>
+            </ol>
+
+            <div class="button-container">
+                <a href="{{tender_documents_url}}" class="button" style="color: white;">View Tender Documents</a>
+            </div>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ Important Considerations</p>
+                <p><strong>This is entirely optional.</strong> You are under no obligation to participate. Consider:</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Tax implications:</strong> Selling may trigger capital gains tax. Consult your tax adviser.</li>
+                    <li><strong>Future upside:</strong> If you sell, you'll forgo any future appreciation</li>
+                    <li><strong>Pro-rata allocation:</strong> If oversubscribed, you may not be able to sell all units tendered</li>
+                    <li><strong>Valuation:</strong> The tender price reflects a specific point in time and may not reflect true value</li>
+                    <li><strong>Fees:</strong> Transaction fees will reduce your net proceeds</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Decision Deadline</h3>
+            <p>If you wish to participate, you must submit your Tender Instruction Form by <strong>{{instruction_deadline}}</strong>.</p>
+
+            <p><strong>Doing nothing:</strong> If we don't hear from you by the deadline, we'll assume you wish to retain your full holding. No action is required if you prefer to hold.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Need Help Deciding?</p>
+                <p style="margin-bottom: 0;">This is a significant decision. We recommend considering your personal circumstances, liquidity needs, tax position, and long-term investment goals. While we cannot provide investment advice, we're happy to clarify the process or tender terms. Please contact {{support_email}} or {{support_phone}} with any questions.</p>
+            </div>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Tender Offer Support</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT DISCLAIMER</strong></p>
+                <p>This communication is for informational purposes only and does not constitute investment advice or a recommendation to sell. Kumbra Capital does not provide tax or investment advice. You should consult your own advisers before making any decision.</p>
+                <p>Tender offers are subject to terms, conditions, and regulatory approval. There is no guarantee that a tender will complete or that you will be able to sell all units tendered. Estimated values are indicative only.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

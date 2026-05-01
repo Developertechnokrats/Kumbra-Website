@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unable to Proceed - Suitability</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Unable to Proceed at This Time</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Thank you for your interest in accessing pre-IPO and private investment opportunities through Kumbra Capital.</p>
+
+            <p>After careful consideration of {{reason_basis}}, we have concluded that we are unable to facilitate this investment for you at this time.</p>
+
+            <p>{{detailed_reason_text}}</p>
+
+            <h3 style="color: #2c5f8d;">Why We've Taken This Decision</h3>
+            <p>At Kumbra Capital, we take our responsibility to clients seriously. Private company investments are:</p>
+            <ul>
+                <li><strong>Illiquid:</strong> Capital can be locked up for years with no ability to exit</li>
+                <li><strong>High-risk:</strong> Total loss of capital is possible</li>
+                <li><strong>Complex:</strong> SPV structures and private markets require sophisticated understanding</li>
+                <li><strong>Uncertain:</strong> No guaranteed outcomes, IPOs, or returns</li>
+            </ul>
+
+            <p>We only proceed when we believe an investor fully understands these risks and has the financial capacity to sustain a total loss without material impact on their financial wellbeing.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">This Is Not a Reflection on You</p>
+                <p style="margin-bottom: 0;">This decision is not a judgment of your capabilities or potential. Private investments simply are not suitable for everyone, regardless of interest or enthusiasm. Our role is to ensure that the investments we facilitate align with an investor's circumstances, experience, and risk tolerance.</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Alternative Suggestions</h3>
+            <p>While we cannot proceed with private investments at this time, you may wish to consider:</p>
+            <ul>
+                <li><strong>Public market exposure:</strong> Listed technology/growth stocks or ETFs provide liquidity and transparency</li>
+                <li><strong>Venture capital funds:</strong> Some regulated funds provide diversified private company exposure with professional management</li>
+                <li><strong>Building experience:</strong> Gaining more experience with public market investing before considering private markets</li>
+                <li><strong>Financial planning:</strong> Working with a financial adviser to build a robust investment strategy</li>
+            </ul>
+
+            <h3 style="color: #2c5f8d;">Future Opportunities</h3>
+            <p>If your circumstances change materially in the future (e.g., significant increase in net worth, investment experience, or risk capacity), you're welcome to reach out again and we can reassess suitability at that time.</p>
+
+            <p>We appreciate your understanding and wish you the very best with your investment journey.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Contact Us</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>SUITABILITY NOTICE</strong></p>
+                <p>This decision has been made in accordance with Kumbra Capital's suitability and risk assessment procedures. We are committed to responsible facilitation of investments and decline to proceed where we believe suitability cannot be established.</p>
+                <p>If you have questions about this decision or wish to discuss our assessment, please contact {{support_email}}.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

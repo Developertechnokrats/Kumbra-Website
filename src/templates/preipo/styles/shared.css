@@ -1,0 +1,420 @@
+/* Shared styles for Pre-IPO documents and emails */
+
+:root {
+  --primary-color: #1e3a5f;
+  --secondary-color: #2c5f8d;
+  --accent-color: #8b7355;
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --text-muted: #6b6b6b;
+  --border-color: #e0e0e0;
+  --bg-light: #f8f9fa;
+  --bg-white: #ffffff;
+  --warning-color: #d97706;
+  --success-color: #059669;
+}
+
+/* Base styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica', 'Arial', sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-white);
+}
+
+/* Document container */
+.document-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 60px;
+  background-color: var(--bg-white);
+}
+
+/* Email container */
+.email-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica', 'Arial', sans-serif;
+}
+
+.email-body {
+  padding: 32px 24px;
+  background-color: var(--bg-white);
+}
+
+/* Typography */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin: 0 0 24px 0;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin: 32px 0 16px 0;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--secondary-color);
+  margin: 24px 0 12px 0;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0 0 16px 0;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.lead {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+/* Header */
+.document-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.logo {
+  max-width: 200px;
+  margin-bottom: 16px;
+}
+
+.document-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.document-subtitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin: 8px 0 0 0;
+}
+
+/* Email header */
+.email-header {
+  background-color: var(--primary-color);
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.email-logo {
+  max-width: 180px;
+  height: auto;
+}
+
+/* Sections */
+.section {
+  margin: 32px 0;
+}
+
+.section-border {
+  border-top: 1px solid var(--border-color);
+  padding-top: 24px;
+  margin-top: 32px;
+}
+
+/* Info boxes */
+.info-box {
+  background-color: var(--bg-light);
+  border-left: 4px solid var(--accent-color);
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+.info-box-title {
+  font-weight: 600;
+  color: var(--primary-color);
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.warning-box {
+  background-color: #fef3c7;
+  border-left: 4px solid var(--warning-color);
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+.risk-box {
+  background-color: #fee2e2;
+  border-left: 4px solid #dc2626;
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+/* Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+}
+
+.data-table th,
+.data-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+  background-color: var(--bg-light);
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.detail-table {
+  width: 100%;
+  margin: 16px 0;
+}
+
+.detail-table td {
+  padding: 8px 0;
+  vertical-align: top;
+}
+
+.detail-table td:first-child {
+  font-weight: 600;
+  color: var(--text-secondary);
+  width: 40%;
+  padding-right: 16px;
+}
+
+/* Lists */
+ul, ol {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  padding-left: 32px;
+  position: relative;
+  margin: 12px 0;
+}
+
+.checklist li:before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  font-size: 18px;
+  color: var(--accent-color);
+}
+
+/* Buttons / CTAs */
+.button {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: var(--primary-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: var(--secondary-color);
+}
+
+.button-secondary {
+  background-color: var(--accent-color);
+}
+
+.button-container {
+  text-align: center;
+  margin: 32px 0;
+}
+
+/* Footer */
+.email-footer {
+  background-color: var(--bg-light);
+  padding: 32px 24px;
+  margin-top: 40px;
+  border-top: 1px solid var(--border-color);
+}
+
+.footer-section {
+  margin: 16px 0;
+}
+
+.footer-heading {
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 14px;
+  margin: 0 0 8px 0;
+}
+
+.footer-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 4px 0;
+}
+
+.disclaimer {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 16px 0;
+  padding: 16px;
+  background-color: var(--bg-light);
+  border-top: 1px solid var(--border-color);
+}
+
+.document-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Form elements */
+.form-group {
+  margin: 24px 0;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.signature-box {
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  margin: 24px 0;
+  min-height: 80px;
+}
+
+/* Print styles */
+@media print {
+  .document-container {
+    padding: 20mm;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  @page {
+    margin: 20mm;
+    size: A4;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+}
+
+/* Mobile responsive */
+@media only screen and (max-width: 600px) {
+  .document-container {
+    padding: 24px;
+  }
+
+  .email-body {
+    padding: 24px 16px;
+  }
+
+  .email-header {
+    padding: 24px 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .button {
+    display: block;
+    padding: 16px;
+  }
+
+  .data-table {
+    font-size: 14px;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 8px;
+  }
+}
+
+/* Utility classes */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-muted { color: var(--text-muted); }
+.text-small { font-size: 14px; }
+.text-large { font-size: 18px; }
+.mt-0 { margin-top: 0; }
+.mb-0 { margin-bottom: 0; }
+.mt-1 { margin-top: 8px; }
+.mb-1 { margin-bottom: 8px; }
+.mt-2 { margin-top: 16px; }
+.mb-2 { margin-bottom: 16px; }
+.mt-3 { margin-top: 24px; }
+.mb-3 { margin-bottom: 24px; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }

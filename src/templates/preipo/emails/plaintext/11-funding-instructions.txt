@@ -1,0 +1,83 @@
+Subject: Funding Instructions - Payment Required
+Preview: Final step: Transfer {{currency}}{{allocation_amount}} by {{payment_deadline_datetime}}
+
+---
+
+Dear {{client_first_name}},
+
+Thank you for completing your subscription documentation for {{opportunity_name}}. The final step is to transfer your investment funds.
+
+PAYMENT DETAILS
+
+Investment Amount: {{currency}}{{allocation_amount}}
+Payment Deadline: {{payment_deadline_datetime}}
+Your Reference: {{payment_reference}}
+
+⚠️ CRITICAL - PAYMENT REFERENCE REQUIRED
+
+You MUST include the reference {{payment_reference}} with your payment. Without this reference, we cannot match your payment to your subscription, which will delay processing.
+
+BANK TRANSFER DETAILS
+
+Account Name: {{bank_account_name}}
+Bank Name: {{bank_name}}
+Sort Code: {{sort_code}}
+Account Number: {{account_number_bank}}
+IBAN: {{iban}}
+BIC/SWIFT: {{swift_bic}}
+
+PAYMENT REFERENCE: {{payment_reference}}
+
+IMPORTANT PAYMENT INSTRUCTIONS
+
+- TRANSFER FROM YOUR OWN ACCOUNT: Funds must come from a bank account in your name. We cannot accept third-party payments.
+
+- SAME-DAY / CHAPS TRANSFERS RECOMMENDED: To ensure timely receipt, especially near the deadline.
+
+- CURRENCY: Payment must be in {{currency}}. We cannot accept payments in other currencies.
+
+- NO CASH OR CHEQUES: Bank transfer only.
+
+- VERIFY DETAILS: Please double-check all details before sending. We cannot be held responsible for misdirected payments.
+
+WHAT HAPPENS AFTER PAYMENT?
+
+1. We'll confirm receipt of your payment (typically within 1 business day)
+2. Your subscription will be processed
+3. You'll receive a Trade Confirmation / Contract Note
+4. Within 14 days, you'll receive your Completion Pack with all final documentation
+
+DEADLINE: {{payment_deadline_datetime}}
+
+If funds are not received by the deadline, your subscription may be cancelled and your allocation may be reallocated. If you anticipate any issues meeting the deadline, please contact us immediately.
+
+CONFIRMATION
+
+Once you've made the transfer, please reply to this email with:
+- Confirmation that payment has been sent
+- The date and time of the transfer
+- Payment reference used
+
+This helps us reconcile your payment quickly.
+
+QUESTIONS?
+
+If you have any concerns or need assistance, please contact us immediately at {{support_email}} or {{support_phone}}.
+
+Best regards,
+Operations Team
+Kumbra Capital
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+
+---
+
+ANTI-FRAUD NOTICE
+
+Always verify bank details directly with Kumbra Capital before sending funds. We will never ask you to send money to a personal account or change bank details via email at short notice. If you receive suspicious instructions, call us immediately on {{support_phone}} to verify.
+
+Kumbra Capital accepts no liability for funds sent to incorrect accounts due to failure to verify details.

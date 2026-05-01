@@ -1,0 +1,42 @@
+Subject: Following Up - Pre-IPO Opportunities
+Preview: Checking in regarding private investment opportunities
+
+---
+
+Dear {{client_first_name}},
+
+I hope this email finds you well. I wanted to follow up on our recent conversation regarding private investment opportunities.
+
+We shared our Investor Overview Guide which outlines how we facilitate access to pre-IPO and late-stage private companies through Special Purpose Vehicles (SPVs). I wanted to check if you had any questions or if there's anything we can clarify.
+
+RESOURCES AVAILABLE
+- Investor Overview Guide: {{overview_guide_url}}
+- Schedule a call: {{booking_link}}
+- FAQs: {{faq_url}}
+
+When suitable opportunities arise, we typically need to move quickly due to limited allocations. Having reviewed our materials in advance can help streamline the process should you wish to participate.
+
+NEXT STEPS (entirely optional):
+- Review the Investor Overview Guide at your convenience
+- Book a brief call if you have questions
+- Let us know if you'd like to be considered for future opportunities
+
+If you'd prefer not to receive further updates on private investment opportunities, please simply reply to let us know, and we'll update our records accordingly.
+
+Best regards,
+{{sender_name}}
+Kumbra Capital
+
+---
+
+CONTACT US
+Email: {{support_email}}
+Phone: {{support_phone}}
+
+---
+
+IMPORTANT DISCLAIMER
+
+This email is for informational purposes only and does not constitute investment advice. Private company investments are illiquid, high-risk, and suitable only for sophisticated investors. Capital is at risk. You may lose all of your invested capital.
+
+Kumbra Capital is a trading name of Kumbra Capital Limited. Registered in England and Wales.

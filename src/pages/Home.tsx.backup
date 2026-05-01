@@ -1,0 +1,223 @@
+import { TrendingUp, Shield, Target, Users, ArrowRight, LineChart, Briefcase, Building2, Zap, Clock, Globe, Award, BarChart3, Smartphone } from 'lucide-react';
+import { useTranslation } from '../hooks/useTranslation';
+import StatsCard from '../components/StatsCard';
+import PerformanceChart from '../components/PerformanceChart';
+
+interface HomeProps {
+  onNavigate: (page: string) => void;
+}
+
+export default function Home({ onNavigate }: HomeProps) {
+  const { t } = useTranslation();
+
+  const features = [
+    {
+      icon: Users,
+      title: t('home.expertise'),
+      description: t('home.expertiseDesc'),
+    },
+    {
+      icon: Target,
+      title: t('home.exclusive'),
+      description: t('home.exclusiveDesc'),
+    },
+    {
+      icon: LineChart,
+      title: t('home.diversified'),
+      description: t('home.diversifiedDesc'),
+    },
+    {
+      icon: Shield,
+      title: t('home.trusted'),
+      description: t('home.trustedDesc'),
+    },
+  ];
+
+  const assetClasses = [
+    {
+      icon: Building2,
+      title: t('home.fixedIncome'),
+      description: t('home.fixedIncomeDesc'),
+      gradient: 'from-blue-500 to-cyan-500',
+      page: 'services',
+    },
+    {
+      icon: Briefcase,
+      title: t('home.managedFunds'),
+      description: t('home.managedFundsDesc'),
+      gradient: 'from-emerald-500 to-teal-500',
+      page: 'services',
+    },
+    {
+      icon: TrendingUp,
+      title: t('home.equities'),
+      description: t('home.equitiesDesc'),
+      gradient: 'from-orange-500 to-amber-500',
+      page: 'services',
+    },
+    {
+      icon: Zap,
+      title: t('home.preIPO'),
+      description: t('home.preIPODesc'),
+      gradient: 'from-slate-700 to-slate-900',
+      page: 'preipo',
+    },
+  ];
+
+  const performanceData = [
+    { label: 'Pre-IPO Portfolio', value: 32.5, color: 'bg-gradient-to-r from-slate-700 to-slate-900' },
+    { label: 'Managed Funds', value: 18.3, color: 'bg-gradient-to-r from-emerald-500 to-teal-500' },
+    { label: 'Equities', value: 24.7, color: 'bg-gradient-to-r from-orange-500 to-amber-500' },
+    { label: 'Fixed Income', value: 8.2, color: 'bg-gradient-to-r from-blue-500 to-cyan-500' },
+  ];
+
+  return (
+    <div className="min-h-screen">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-50 via-white to-slate-100">
+        <div className="absolute inset-0 bg-grid-slate-200 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
+
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+        <div className="absolute top-40 right-10 w-72 h-72 bg-slate-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+        <div className="absolute bottom-20 left-1/2 w-72 h-72 bg-cyan-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="animate-fadeInLeft">
+              <h1 className="text-5xl md:text-7xl font-bold text-slate-900 mb-6 leading-tight">
+                {t('home.heroTitle')}
+              </h1>
+              <p className="text-xl md:text-2xl text-slate-600 mb-8 leading-relaxed">
+                {t('home.heroSubtitle')}
+              </p>
+              <p className="text-lg text-slate-600 mb-12 leading-relaxed">
+                Based in London and Frankfurt, Kumbra Capital bridges the gap between retail investors and institutional-grade opportunities. Our expert team curates exclusive pre-IPO investments, carefully selected equities, premium bonds, and professionally managed funds to help you build wealth strategically.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <button
+                  onClick={() => onNavigate('contact')}
+                  className="group px-8 py-4 bg-slate-900 text-white rounded-lg font-semibold text-lg hover:bg-slate-800 transform hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl flex items-center justify-center space-x-2"
+                >
+                  <span>{t('home.ctaButton')}</span>
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                </button>
+                <button
+                  onClick={() => onNavigate('preipo')}
+                  className="px-8 py-4 bg-white text-slate-900 rounded-lg font-semibold text-lg border-2 border-slate-900 hover:bg-slate-900 hover:text-white transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
+                >
+                  {t('home.learnMore')}
+                </button>
+              </div>
+            </div>
+
+            <div className="relative animate-fadeInRight">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src="https://images.pexels.com/photos/7567432/pexels-photo-7567432.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Financial Growth"
+                  className="w-full h-[500px] object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent"></div>
+                <div className="absolute bottom-8 left-8 right-8 text-white">
+                  <p className="text-2xl font-bold mb-2">Institutional Quality</p>
+                  <p className="text-slate-200">Investment opportunities for discerning investors</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              {t('home.whyChoose')}
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {features.map((feature, index) => (
+              <div
+                key={index}
+                className="group p-8 rounded-2xl bg-gradient-to-br from-slate-50 to-white border border-slate-200 hover:border-slate-300 hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300 animate-fadeInUp"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <div className="w-14 h-14 bg-gradient-to-br from-slate-700 to-slate-900 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <feature.icon className="w-7 h-7 text-white" />
+                </div>
+                <h3 className="text-xl font-semibold text-slate-900 mb-3">
+                  {feature.title}
+                </h3>
+                <p className="text-slate-600 leading-relaxed">
+                  {feature.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 bg-gradient-to-b from-white to-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              {t('home.assetClasses')}
+            </h2>
+            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+              {t('home.assetClassesDesc')}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {assetClasses.map((asset, index) => (
+              <div
+                key={index}
+                onClick={() => onNavigate(asset.page)}
+                className="group relative overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-transparent cursor-pointer transform hover:scale-105 transition-all duration-500 shadow-lg hover:shadow-2xl animate-fadeInUp"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <div className={`absolute inset-0 bg-gradient-to-br ${asset.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
+
+                <div className="relative p-8">
+                  <div className={`w-16 h-16 bg-gradient-to-br ${asset.gradient} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`}>
+                    <asset.icon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-slate-900 mb-3">
+                    {asset.title}
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed mb-4">
+                    {asset.description}
+                  </p>
+                  <div className="flex items-center text-slate-900 font-semibold group-hover:translate-x-2 transition-transform duration-300">
+                    <span className="mr-2">{t('home.learnMore')}</span>
+                    <ArrowRight className="w-5 h-5" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 bg-gradient-to-br from-slate-900 to-slate-800 text-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-grid-white/5 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
+
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            {t('home.readyToStart')}
+          </h2>
+          <p className="text-xl text-slate-300 mb-10 leading-relaxed">
+            {t('home.readyDesc')}
+          </p>
+          <button
+            onClick={() => onNavigate('contact')}
+            className="group px-10 py-5 bg-white text-slate-900 rounded-lg font-semibold text-lg hover:bg-slate-100 transform hover:scale-105 transition-all duration-300 shadow-2xl inline-flex items-center space-x-2"
+          >
+            <span>{t('home.scheduleConsultation')}</span>
+            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+          </button>
+        </div>
+      </section>
+    </div>
+  );
+}

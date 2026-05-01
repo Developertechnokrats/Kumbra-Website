@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q{{quarter}} {{year}} Investor Update - {{opportunity_name}}</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">Q{{quarter}} {{year}} Investor Update</h2>
+            <p class="text-muted" style="margin-top: -8px;">{{opportunity_name}} via {{spv_name}}</p>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>Thank you for your investment in {{opportunity_name}} via our SPV structure. This update covers developments during Q{{quarter}} {{year}}.</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Your Investment Summary</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>SPV:</strong></td>
+                        <td>{{spv_name}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Your Investment:</strong></td>
+                        <td>{{currency}}{{allocation_amount}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Units Held:</strong></td>
+                        <td>{{units_held}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Investment Date:</strong></td>
+                        <td>{{investment_date}}</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Company Update</h3>
+            <p>{{company_update_text}}</p>
+
+            <h3 style="color: #2c5f8d;">Recent Developments</h3>
+            <ul>
+                {{recent_developments_list}}
+            </ul>
+
+            <h3 style="color: #2c5f8d;">Financial Performance (if available)</h3>
+            <p>{{financial_performance_text}}</p>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ Information Availability</p>
+                <p style="margin-bottom: 0;">As a private company, {{issuer_company}} is not required to disclose financial information publicly. The information provided in this update is based on publicly available sources, company announcements, and/or limited information shared with investors. Information may be incomplete or subject to change.</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Liquidity & Exit Considerations</h3>
+            <p>{{liquidity_update_text}}</p>
+
+            <p><strong>IPO Status:</strong> {{ipo_status_text}}</p>
+
+            <p><strong>Secondary Market Activity:</strong> {{secondary_market_text}}</p>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">Reminder: No Guaranteed Exit</p>
+                <p style="margin-bottom: 0;">There remains no guarantee of a liquidity event, IPO, or exit. Market conditions, company performance, and management decisions can all impact exit timing and outcomes. Please continue to treat this as a long-term, illiquid investment.</p>
+            </div>
+
+            <h3 style="color: #2c5f8d;">SPV Status</h3>
+            <table class="detail-table">
+                <tr>
+                    <td><strong>Total SPV Investors:</strong></td>
+                    <td>{{total_spv_investors}}</td>
+                </tr>
+                <tr>
+                    <td><strong>Total Invested:</strong></td>
+                    <td>{{currency}}{{total_spv_invested}}</td>
+                </tr>
+                <tr>
+                    <td><strong>SPV Manager:</strong></td>
+                    <td>{{spv_manager_name}}</td>
+                </tr>
+            </table>
+
+            <h3 style="color: #2c5f8d;">Fees & Costs</h3>
+            <p>{{fees_update_text}}</p>
+
+            <h3 style="color: #2c5f8d;">Looking Ahead</h3>
+            <p>{{forward_looking_text}}</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Questions or Concerns?</p>
+                <p style="margin-bottom: 0;">If you have questions about this update or your investment, please contact us at {{support_email}} or {{support_phone}}. You can also access your investment details anytime via your <a href="{{client_portal_url}}" style="color: #2c5f8d;">client portal</a>.</p>
+            </div>
+
+            <p>Thank you for your continued trust in Kumbra Capital.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Investor Relations</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+                <p class="footer-text">Client Portal: {{client_portal_url}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>FORWARD-LOOKING STATEMENTS</strong></p>
+                <p>This update may contain forward-looking statements regarding the company, market conditions, or potential events. These are based on current information and assumptions and are subject to risks and uncertainties. Actual results may differ materially. Past performance and current valuations are not indicative of future results.</p>
+                <p>This update is for informational purposes only and does not constitute investment advice or a recommendation to buy, sell, or hold.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPO Filing Announcement - {{opportunity_name}}</title>
+    <link rel="stylesheet" href="../styles/shared.css">
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8f9fa;">
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <img src="{{logo_url}}" alt="Kumbra Capital" class="email-logo" style="max-width: 180px;">
+        </div>
+
+        <!-- Body -->
+        <div class="email-body">
+            <h2 style="color: #1e3a5f; margin-top: 0;">IPO Update: {{issuer_company}} Files for Public Listing</h2>
+
+            <p>Dear {{client_first_name}},</p>
+
+            <p>We're writing to inform you that <strong>{{issuer_company}}</strong>, the underlying company in your {{opportunity_name}} investment, has filed for an initial public offering (IPO).</p>
+
+            <div class="info-box">
+                <p class="info-box-title">Filing Details</p>
+                <table class="detail-table" style="width: 100%;">
+                    <tr>
+                        <td><strong>Company:</strong></td>
+                        <td>{{issuer_company}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Filing Date:</strong></td>
+                        <td>{{filing_date}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Exchange:</strong></td>
+                        <td>{{target_exchange}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ticker Symbol (proposed):</strong></td>
+                        <td>{{proposed_ticker}}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Your Investment:</strong></td>
+                        <td>{{currency}}{{allocation_amount}} ({{units_held}} units)</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3 style="color: #2c5f8d;">What This Means</h3>
+            <p>The IPO filing is a significant milestone, but it's important to understand what it does and does not mean:</p>
+
+            <p><strong>✓ What it means:</strong></p>
+            <ul>
+                <li>The company has initiated the public listing process</li>
+                <li>Regulatory review is underway</li>
+                <li>Financial and operational details will become public (via the prospectus)</li>
+                <li>A potential path to liquidity may be opening</li>
+            </ul>
+
+            <div class="warning-box">
+                <p class="info-box-title">⚠️ What It Does NOT Mean</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Not guaranteed:</strong> IPO filings can be withdrawn or delayed indefinitely</li>
+                    <li><strong>Timing uncertain:</strong> The process typically takes 3-12 months, but can be longer</li>
+                    <li><strong>Not immediate liquidity:</strong> Even if the IPO proceeds, lock-up periods may apply</li>
+                    <li><strong>No guaranteed pricing:</strong> The IPO price will depend on market conditions and investor demand</li>
+                    <li><strong>Not a recommendation:</strong> This does not constitute advice to hold or sell</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #2c5f8d;">Lock-Up Considerations</h3>
+            <p>Shares held by SPVs and early investors are typically subject to a "lock-up period" following an IPO, during which they cannot be sold. This is usually 90-180 days post-IPO, but can vary.</p>
+
+            <p><strong>Estimated lock-up (subject to confirmation):</strong> {{estimated_lockup_period}}</p>
+
+            <h3 style="color: #2c5f8d;">Next Steps & Timeline</h3>
+            <ol>
+                <li><strong>Now:</strong> IPO filing is public; prospectus is available for review</li>
+                <li><strong>Coming weeks/months:</strong> Regulatory review and roadshow</li>
+                <li><strong>When priced:</strong> We'll notify you of final IPO pricing and trading date</li>
+                <li><strong>Post-IPO:</strong> We'll provide details on any lock-up expiry and distribution options</li>
+            </ol>
+
+            <div class="info-box">
+                <p class="info-box-title">What You Should Do</p>
+                <ul style="margin: 8px 0 0 0;">
+                    <li><strong>Review the prospectus:</strong> Now that the company is going public, detailed financial information will be available</li>
+                    <li><strong>Monitor news:</strong> We'll send updates, but you may also wish to follow news independently</li>
+                    <li><strong>Consult advisers:</strong> Consider speaking with your tax adviser about potential tax planning</li>
+                    <li><strong>Stay patient:</strong> The process can take time and may not proceed as expected</li>
+                </ul>
+            </div>
+
+            <div class="risk-box">
+                <p class="info-box-title" style="color: #dc2626;">⚠️ Risk Reminder</p>
+                <p style="margin-bottom: 0;">Even with an IPO filing, risk remains. IPOs can be postponed, cancelled, or price below expectations. Market conditions can change. Please continue to treat this as a high-risk, illiquid investment until you have successfully realised proceeds.</p>
+            </div>
+
+            <p>We'll keep you informed as developments occur. If you have any questions, please don't hesitate to reach out.</p>
+
+            <p>Best regards,<br>
+            <strong>The Kumbra Capital Team</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="email-footer">
+            <div class="footer-section">
+                <p class="footer-heading">Investor Relations</p>
+                <p class="footer-text">Email: {{support_email}}</p>
+                <p class="footer-text">Phone: {{support_phone}}</p>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>IMPORTANT DISCLAIMER</strong></p>
+                <p>This update is for informational purposes only and does not constitute investment advice. IPO outcomes are uncertain. Filings may be withdrawn or delayed. IPO pricing, timing, and allocations are beyond Kumbra Capital's control. Lock-up periods and distribution mechanics are subject to change.</p>
+                <p>Do not make investment decisions based solely on IPO filings. Past IPO performance is not indicative of future results.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
