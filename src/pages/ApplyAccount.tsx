@@ -271,7 +271,7 @@ export default function ApplyAccount({ onNavigate }: ApplyAccountProps) {
       title,
       file_url: publicUrlData.publicUrl,
       file_size: file.size,
-      status: 'PENDING' as any,
+      status: 'AVAILABLE' as any,
       requires_signature: false,
       uploaded_by: null,
     } as any);
