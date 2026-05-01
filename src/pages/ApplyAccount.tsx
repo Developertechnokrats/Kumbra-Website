@@ -255,8 +255,9 @@ export default function ApplyAccount({ onNavigate }: ApplyAccountProps) {
     });
 
   if (uploadError) {
-    throw uploadError;
-  }
+  console.error('Storage upload error:', uploadError);
+  throw new Error(uploadError.message);
+}
 
   const { data: publicUrlData } = supabase.storage
     .from('client-documents')
@@ -276,8 +277,9 @@ export default function ApplyAccount({ onNavigate }: ApplyAccountProps) {
     } as any);
 
   if (documentError) {
-    throw documentError;
-  }
+  console.error('Document insert error:', documentError);
+  throw new Error(documentError.message);
+}
 };
 
   const handleSubmit = async (e: React.FormEvent) => {
