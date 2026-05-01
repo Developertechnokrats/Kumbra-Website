@@ -269,7 +269,7 @@ export default function ApplyAccount({ onNavigate }: ApplyAccountProps) {
       client_id: clientId,
       type: 'KYC' as any,
       title,
-      file_url: publicUrlData.publicUrl,
+      file_url: uploadData.path,
       file_size: file.size,
       status: 'AVAILABLE' as any,
       requires_signature: false,
