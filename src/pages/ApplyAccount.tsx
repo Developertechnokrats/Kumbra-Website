@@ -259,9 +259,6 @@ export default function ApplyAccount({ onNavigate }: ApplyAccountProps) {
   throw new Error(uploadError.message);
 }
 
-  const { data: publicUrlData } = supabase.storage
-    .from('client-documents')
-    .getPublicUrl(uploadData.path);
 
   const { error: documentError } = await supabase
     .from('documents')
